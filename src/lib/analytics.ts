@@ -1,6 +1,9 @@
 import "server-only";
-import { prisma } from "./prisma";
 import { getMinCellSize } from "./analytics-privacy";
+import { getAllElections, getSurveyById, getSurveyForConstituency, getOptionMeta, getPartyById } from "./store/structural";
+import { loadResponsesForScope, loadResponsesForElection } from "./store/responses";
+import type { StoredResponse } from "./store/types";
+import type { SurveyRecord } from "./store/types";
 
 export interface OptionTally {
   key: string;
@@ -26,46 +29,45 @@ export interface QuestionResult {
 // of this file (unchanged) doesn't need touching.
 const getMinGroupSize = getMinCellSize;
 
+/** Party colour for an option that carries a partyId but no nested party
+ *  record (candidate options are built that way). */
+async function partyColorHex(partyId: string | null | undefined): Promise<string | undefined> {
+  if (!partyId) return undefined;
+  const party = await getPartyById(partyId);
+  return party?.colorHex ?? undefined;
+}
+
 async function tallyQuestion(surveyId: string, questionKey: string): Promise<QuestionResult | null> {
-  const question = await prisma.surveyQuestion.findFirst({
-    where: { surveyId, key: questionKey },
-    include: { options: { include: { party: true } } },
-  });
+  const survey = await getSurveyById(surveyId);
+  if (!survey) return null;
+  const question = survey.questions.find((q) => q.key === questionKey);
   if (!question) return null;
 
   const minRequired = await getMinGroupSize();
 
-  const answers = await prisma.surveyAnswer.findMany({
-    where: {
-      questionId: question.id,
-      optionId: { not: null },
-      response: { status: "VALID" },
-    },
-    select: { optionId: true },
-  });
-
+  const responses = await loadResponsesForScope({ surveyId, status: "VALID" });
   const counts = new Map<string, number>();
-  for (const a of answers) {
-    if (!a.optionId) continue;
-    counts.set(a.optionId, (counts.get(a.optionId) ?? 0) + 1);
+  let total = 0;
+  for (const r of responses) {
+    for (const key of r.answers[questionKey] ?? []) {
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+      total += 1;
+    }
   }
-  const total = answers.length;
 
-  const options: OptionTally[] = question.options
-    .filter((o) => o.key !== "prefer_not_to_say")
-    .map((o) => {
-      const count = counts.get(o.id) ?? 0;
-      return {
-        key: o.key,
-        label: o.label,
-        count,
-        pct: total > 0 ? Math.round((count / total) * 1000) / 10 : 0,
-        colorHex: o.party?.colorHex,
-        partyId: o.partyId ?? undefined,
-        candidateId: o.candidateRef ?? undefined,
-      };
-    })
-    .sort((a, b) => b.count - a.count);
+  const options: OptionTally[] = [];
+  for (const o of question.options.filter((o) => o.key !== "prefer_not_to_say")) {
+    options.push({
+      key: o.key,
+      label: o.label,
+      count: counts.get(o.key) ?? 0,
+      pct: total > 0 ? Math.round(((counts.get(o.key) ?? 0) / total) * 1000) / 10 : 0,
+      colorHex: o.party?.colorHex ?? (await partyColorHex(o.partyId)),
+      partyId: o.partyId ?? undefined,
+      candidateId: o.candidateRef ?? undefined,
+    });
+  }
+  options.sort((a, b) => b.count - a.count);
 
   return {
     questionKey,
@@ -81,7 +83,7 @@ async function tallyQuestion(surveyId: string, questionKey: string): Promise<Que
 // than one active survey across different elections (e.g. an Assembly and a
 // Lok Sabha election both active at once), and results must never mix them.
 export async function getConstituencyResults(constituencyId: string, electionId: string) {
-  const survey = await prisma.survey.findFirst({ where: { constituencyId, electionId, isActive: true } });
+  const survey = await getSurveyForConstituency(electionId, constituencyId);
   if (!survey) return null;
 
   const [candidateResult, partyResult, issueResult] = await Promise.all([
@@ -90,18 +92,18 @@ export async function getConstituencyResults(constituencyId: string, electionId:
     tallyQuestion(survey.id, "top_issue"),
   ]);
 
-  const latestResponse = await prisma.surveyResponse.findFirst({
-    where: { surveyId: survey.id, status: "VALID" },
-    orderBy: { createdAt: "desc" },
-    select: { createdAt: true },
-  });
+  const responses = await loadResponsesForScope({ surveyId: survey.id, status: "VALID" });
+  let latest: string | null = null;
+  for (const r of responses) {
+    if (!latest || r.createdAt > latest) latest = r.createdAt;
+  }
 
   return {
     surveyId: survey.id,
     candidateResult,
     partyResult,
     issueResult,
-    lastUpdated: latestResponse?.createdAt ?? null,
+    lastUpdated: latest ? new Date(latest) : null,
   };
 }
 
@@ -121,6 +123,40 @@ export interface DemographicBreakdown {
   }>;
 }
 
+/** VALID responses across every currently-active election (homepage /
+ *  cross-state rollups). */
+async function loadValidResponsesForActiveElections(): Promise<StoredResponse[]> {
+  const elections = (await getAllElections()).filter((e) => e.isActive);
+  const out: StoredResponse[] = [];
+  for (const election of elections) {
+    out.push(...(await loadResponsesForElection(election.id, { status: "VALID" })));
+  }
+  return out;
+}
+
+function tallyTopIssues(
+  responses: StoredResponse[],
+  limit: number,
+  minRequired: number
+): { total: number; sufficientSample: boolean; minRequired: number; issues: { key: string; label: string; count: number; pct: number }[] } {
+  const counts = new Map<string, { label: string; count: number }>();
+  let total = 0;
+  for (const r of responses) {
+    for (const key of r.answers.top_issue ?? []) {
+      total += 1;
+      if (key === "other") continue;
+      const cur = counts.get(key) ?? { label: key, count: 0 };
+      cur.count += 1;
+      counts.set(key, cur);
+    }
+  }
+  const sorted = Array.from(counts.entries())
+    .map(([key, v]) => ({ key, label: v.label, count: v.count, pct: total ? Math.round((v.count / total) * 1000) / 10 : 0 }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, limit);
+  return { total, sufficientSample: total >= minRequired, minRequired, issues: sorted };
+}
+
 // electionId is required scoping — without it this aggregates "top issue"
 // answers across every election in every state, which is never the intended
 // meaning of "statewide" despite the function's name (kept for the one
@@ -128,27 +164,15 @@ export interface DemographicBreakdown {
 // statewide rollup would need to aggregate per-election explicitly).
 export async function getStatewideTopIssues(electionId: string, limit = 6) {
   const minRequired = await getMinGroupSize();
-  const answers = await prisma.surveyAnswer.findMany({
-    where: {
-      question: { key: "top_issue" },
-      optionId: { not: null },
-      response: { status: "VALID", survey: { electionId } },
-    },
-    select: { option: { select: { key: true, label: true } } },
-  });
-  const counts = new Map<string, { label: string; count: number }>();
-  for (const a of answers) {
-    if (!a.option || a.option.key === "other") continue;
-    const cur = counts.get(a.option.key) ?? { label: a.option.label, count: 0 };
-    cur.count += 1;
-    counts.set(a.option.key, cur);
+  const responses = await loadResponsesForElection(electionId, { status: "VALID" });
+  const result = tallyTopIssues(responses, limit, minRequired);
+  // Labels come from the option metadata (same labels the survey shows),
+  // not the raw key — the old version read them from the SurveyOption rows.
+  for (const issue of result.issues) {
+    const meta = await getOptionMeta("top_issue", issue.key);
+    if (meta) issue.label = meta.label;
   }
-  const total = answers.length;
-  const sorted = Array.from(counts.entries())
-    .map(([key, v]) => ({ key, label: v.label, count: v.count, pct: total ? Math.round((v.count / total) * 1000) / 10 : 0 }))
-    .sort((a, b) => b.count - a.count)
-    .slice(0, limit);
-  return { total, sufficientSample: total >= minRequired, minRequired, issues: sorted };
+  return result;
 }
 
 // Cross-state variant of getStatewideTopIssues: aggregates "top_issue"
@@ -159,27 +183,13 @@ export async function getStatewideTopIssues(electionId: string, limit = 6) {
 // version exactly as it is.
 export async function getTopIssuesOverall(limit = 6) {
   const minRequired = await getMinGroupSize();
-  const answers = await prisma.surveyAnswer.findMany({
-    where: {
-      question: { key: "top_issue" },
-      optionId: { not: null },
-      response: { status: "VALID", survey: { election: { isActive: true } } },
-    },
-    select: { option: { select: { key: true, label: true } } },
-  });
-  const counts = new Map<string, { label: string; count: number }>();
-  for (const a of answers) {
-    if (!a.option || a.option.key === "other") continue;
-    const cur = counts.get(a.option.key) ?? { label: a.option.label, count: 0 };
-    cur.count += 1;
-    counts.set(a.option.key, cur);
+  const responses = await loadValidResponsesForActiveElections();
+  const result = tallyTopIssues(responses, limit, minRequired);
+  for (const issue of result.issues) {
+    const meta = await getOptionMeta("top_issue", issue.key);
+    if (meta) issue.label = meta.label;
   }
-  const total = answers.length;
-  const sorted = Array.from(counts.entries())
-    .map(([key, v]) => ({ key, label: v.label, count: v.count, pct: total ? Math.round((v.count / total) * 1000) / 10 : 0 }))
-    .sort((a, b) => b.count - a.count)
-    .slice(0, limit);
-  return { total, sufficientSample: total >= minRequired, minRequired, issues: sorted };
+  return result;
 }
 
 // Maps each homepage "मुद्दे जो मायने रखते हैं" card (src/components/home/
@@ -213,27 +223,16 @@ export interface HomepageIssueStats {
 }
 
 export async function getHomepageIssueStats(): Promise<HomepageIssueStats> {
-  // Each constituency's survey has its own SurveyOption rows for "top_issue"
-  // (same `key` string, different row per survey), so there is no single
-  // optionId to group by across surveys — a lean per-answer select of just
-  // the option's stable key (not the full response/answer record) is the
-  // correct aggregation here, matching the existing getTopIssuesOverall
-  // pattern above.
-  const answers = await prisma.surveyAnswer.findMany({
-    where: {
-      question: { key: "top_issue" },
-      optionId: { not: null },
-      response: { status: "VALID", survey: { election: { isActive: true } } },
-    },
-    select: { option: { select: { key: true } } },
-  });
+  const responses = await loadValidResponsesForActiveElections();
 
   const counts = new Map<string, number>();
-  for (const answer of answers) {
-    if (!answer.option) continue;
-    counts.set(answer.option.key, (counts.get(answer.option.key) ?? 0) + 1);
+  let total = 0;
+  for (const r of responses) {
+    for (const key of r.answers.top_issue ?? []) {
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+      total += 1;
+    }
   }
-  const total = answers.length;
 
   const percentages: Record<string, number | null> = {};
   for (const [cardKey, sourceKeys] of Object.entries(HOMEPAGE_ISSUE_SOURCE_MAP)) {
@@ -254,76 +253,60 @@ export async function getConstituencyDemographicBreakdown(
   dimension: DemographicDimension,
   target: "candidate_choice" | "party_preference" = "candidate_choice"
 ): Promise<DemographicBreakdown | null> {
-  const survey = await prisma.survey.findFirst({ where: { constituencyId, electionId, isActive: true } });
+  const survey: SurveyRecord | null = await getSurveyForConstituency(electionId, constituencyId);
   if (!survey) return null;
 
   const minRequired = await getMinGroupSize();
 
-  const dimensionQuestion = await prisma.surveyQuestion.findFirst({
-    where: { surveyId: survey.id, key: dimension },
-    include: { options: true },
-  });
-  const targetQuestion = await prisma.surveyQuestion.findFirst({
-    where: { surveyId: survey.id, key: target },
-    include: { options: { include: { party: true } } },
-  });
+  const dimensionQuestion = survey.questions.find((q) => q.key === dimension);
+  const targetQuestion = survey.questions.find((q) => q.key === target);
   if (!dimensionQuestion || !targetQuestion) return null;
 
-  // response -> selected dimension option key
-  const dimensionAnswers = await prisma.surveyAnswer.findMany({
-    where: {
-      questionId: dimensionQuestion.id,
-      optionId: { not: null },
-      response: { status: "VALID" },
-    },
-    select: { responseId: true, optionId: true, option: { select: { key: true, label: true } } },
-  });
+  const responses = await loadResponsesForScope({ surveyId: survey.id, status: "VALID" });
+
+  const dimensionMeta = new Map(dimensionQuestion.options.map((o) => [o.key, o]));
+  const targetMeta = new Map(targetQuestion.options.map((o) => [o.key, o]));
+
+  // response -> selected dimension option key (prefer_not_to_say excluded)
   const responseToGroup = new Map<string, { key: string; label: string }>();
-  for (const a of dimensionAnswers) {
-    if (a.option && a.option.key !== "prefer_not_to_say") {
-      responseToGroup.set(a.responseId, { key: a.option.key, label: a.option.label });
-    }
+  for (const r of responses) {
+    const dimKey = r.answers[dimension]?.[0];
+    if (!dimKey || dimKey === "prefer_not_to_say") continue;
+    const opt = dimensionMeta.get(dimKey);
+    if (opt) responseToGroup.set(r.id, { key: dimKey, label: opt.label });
   }
-
-  const targetAnswers = await prisma.surveyAnswer.findMany({
-    where: {
-      questionId: targetQuestion.id,
-      optionId: { not: null },
-      response: { status: "VALID" },
-    },
-    select: { responseId: true, optionId: true },
-  });
-
-  const optionMeta = new Map(targetQuestion.options.map((o) => [o.id, o]));
 
   const groupTally = new Map<string, { label: string; total: number; counts: Map<string, number> }>();
-  for (const ta of targetAnswers) {
-    const group = responseToGroup.get(ta.responseId);
-    if (!group || !ta.optionId) continue;
-    if (!groupTally.has(group.key)) {
-      groupTally.set(group.key, { label: group.label, total: 0, counts: new Map() });
+  for (const r of responses) {
+    const group = responseToGroup.get(r.id);
+    if (!group) continue;
+    for (const targetKey of r.answers[target] ?? []) {
+      if (!groupTally.has(group.key)) {
+        groupTally.set(group.key, { label: group.label, total: 0, counts: new Map() });
+      }
+      const g = groupTally.get(group.key)!;
+      g.total += 1;
+      g.counts.set(targetKey, (g.counts.get(targetKey) ?? 0) + 1);
     }
-    const g = groupTally.get(group.key)!;
-    g.total += 1;
-    g.counts.set(ta.optionId, (g.counts.get(ta.optionId) ?? 0) + 1);
   }
 
-  const groups = Array.from(groupTally.entries()).map(([groupKey, g]) => {
-    const options: OptionTally[] = Array.from(g.counts.entries())
-      .map(([optionId, count]) => {
-        const opt = optionMeta.get(optionId);
-        return {
-          key: opt?.key ?? optionId,
-          label: opt?.label ?? "?",
-          count,
-          pct: g.total > 0 ? Math.round((count / g.total) * 1000) / 10 : 0,
-          colorHex: opt?.party?.colorHex,
-          partyId: opt?.partyId ?? undefined,
-        };
-      })
-      .sort((a, b) => b.count - a.count);
+  const groups = [];
+  for (const [groupKey, g] of groupTally.entries()) {
+    const options: OptionTally[] = [];
+    for (const [optionKey, count] of g.counts.entries()) {
+      const opt = targetMeta.get(optionKey);
+      options.push({
+        key: opt?.key ?? optionKey,
+        label: opt?.label ?? "?",
+        count,
+        pct: g.total > 0 ? Math.round((count / g.total) * 1000) / 10 : 0,
+        colorHex: opt?.party?.colorHex ?? (await partyColorHex(opt?.partyId)),
+        partyId: opt?.partyId ?? undefined,
+      });
+    }
+    options.sort((a, b) => b.count - a.count);
 
-    return {
+    groups.push({
       groupKey,
       groupLabel: g.label,
       total: g.total,
@@ -331,8 +314,8 @@ export async function getConstituencyDemographicBreakdown(
       minRequired,
       candidateOptions: target === "candidate_choice" ? options : [],
       partyOptions: target === "party_preference" ? options : [],
-    };
-  });
+    });
+  }
 
   return { dimension, groups };
 }

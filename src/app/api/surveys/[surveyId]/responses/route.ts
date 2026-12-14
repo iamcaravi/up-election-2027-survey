@@ -1,12 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { prisma } from "@/lib/prisma";
 import { saltedHash, getClientIp } from "@/lib/hash";
 import { isRateLimited } from "@/lib/rate-limit";
 import {
   SurveySubmissionValidationError,
+  storeValidationDb,
   validateSurveySubmission,
 } from "@/lib/survey-response-validation";
+import { getSurveyById } from "@/lib/store/structural";
+import {
+  countRecentResponses,
+  createResponse,
+  findRecentDuplicate,
+} from "@/lib/store/responses";
+import { createModerationFlag } from "@/lib/store/admin";
+import { REAL_DATA_SOURCE } from "@/lib/synthetic-data";
 
 const answerSchema = z.object({
   questionKey: z.string().min(1),
@@ -22,10 +30,7 @@ const bodySchema = z.object({
 async function postSurveyResponse(req: NextRequest, { params }: { params: Promise<{ surveyId: string }> }) {
   const { surveyId } = await params;
 
-  const survey = await prisma.survey.findUnique({
-    where: { id: surveyId },
-    include: { questions: { include: { options: { include: { party: { select: { id: true, isActive: true } } } } } } },
-  });
+  const survey = await getSurveyById(surveyId);
   if (!survey) {
     return NextResponse.json({ error: "Survey not found." }, { status: 404 });
   }
@@ -48,23 +53,20 @@ async function postSurveyResponse(req: NextRequest, { params }: { params: Promis
     return NextResponse.json({ error: "Too many requests. Please slow down." }, { status: 429 });
   }
 
-  let activeSurvey = survey;
-  if (
-    answers.some((a) => a.questionKey === "mla_satisfaction") &&
-    !activeSurvey.questions.some((q) => q.key === "mla_satisfaction")
-  ) {
-    const { ensureMlaSatisfactionQuestion } = await import("@/lib/survey-template-data");
-    await ensureMlaSatisfactionQuestion(prisma, activeSurvey.id);
-    const refreshed = await prisma.survey.findUnique({
-      where: { id: surveyId },
-      include: { questions: { include: { options: { include: { party: { select: { id: true, isActive: true } } } } } } },
-    });
-    if (refreshed) activeSurvey = refreshed;
-  }
-
+  // The MLA question is part of the survey template by construction, so no
+  // sync step is needed here (the old ensureMlaSatisfactionQuestion
+  // write-on-read is gone).
   let resolvedAnswers;
   try {
-    resolvedAnswers = await validateSurveySubmission(prisma, activeSurvey, answers);
+    resolvedAnswers = await validateSurveySubmission(
+      storeValidationDb,
+      {
+        ...survey,
+        startsAt: survey.startsAt ? new Date(survey.startsAt) : null,
+        endsAt: survey.endsAt ? new Date(survey.endsAt) : null,
+      },
+      answers
+    );
   } catch (error) {
     if (error instanceof SurveySubmissionValidationError) {
       return NextResponse.json({ error: error.message }, { status: error.statusCode });
@@ -73,10 +75,7 @@ async function postSurveyResponse(req: NextRequest, { params }: { params: Promis
   }
 
   // --- Duplicate detection: one response per fingerprint per survey per 24h ------
-  const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
-  const recentDuplicate = await prisma.surveyResponse.findFirst({
-    where: { surveyId, fingerprint: fingerprintHash, createdAt: { gte: since } },
-  });
+  const recentDuplicate = await findRecentDuplicate(surveyId, fingerprintHash, 24 * 60 * 60 * 1000);
 
   // --- Burst detection: same IP / device submitting high volume quickly ----------
   // Indian mobile carriers (Jio, Airtel) route large populations through shared
@@ -84,17 +83,9 @@ async function postSurveyResponse(req: NextRequest, { params }: { params: Promis
   // the same cell tower while preserving automated burst protection, we evaluate:
   // 1. Same IP + same device fingerprint submitting repeatedly (>5 in 10m) -> FLAGGED
   // 2. Heavy automated network flood (>60 responses from single IP in 10m) -> FLAGGED
-  const tenMinutesAgo = new Date(Date.now() - 10 * 60 * 1000);
-  // Keep Prisma queries sequential on the Worker/Neon adapter. The same
-  // Worker isolate can otherwise attempt overlapping database I/O on one
-  // Prisma client, which has already caused intermittent Worker API failures
-  // in this deployment.
-  const recentFromIp = await prisma.surveyResponse.count({
-    where: { ipHash, createdAt: { gte: tenMinutesAgo } },
-  });
-  const recentFromIpAndDevice = await prisma.surveyResponse.count({
-    where: { ipHash, fingerprint: fingerprintHash, createdAt: { gte: tenMinutesAgo } },
-  });
+  const tenMinutesMs = 10 * 60 * 1000;
+  const recentFromIp = await countRecentResponses({ ipHash, sinceMs: tenMinutesMs });
+  const recentFromIpAndDevice = await countRecentResponses({ ipHash, fingerprint: fingerprintHash, sinceMs: tenMinutesMs });
 
   let status: "VALID" | "FLAGGED" | "REJECTED" = "VALID";
   let flagReason: string | null = null;
@@ -109,31 +100,53 @@ async function postSurveyResponse(req: NextRequest, { params }: { params: Promis
     flagReason = "Unusually high submission volume from this network in a short window.";
   }
 
-  // Keep the public submission path to ordinary edge-compatible writes.
-  // The Worker uses Prisma's Neon adapter, and there is no need for an
-  // interactive transaction here because the response + its answers can be
-  // created in one nested INSERT. This also avoids transaction-session
-  // overhead on every mobile/desktop submission.
-  const created = await prisma.surveyResponse.create({
-    data: {
-      surveyId,
-      constituencyId: survey.constituencyId!,
-      status,
-      ipHash,
-      fingerprint: fingerprintHash,
-      flagReason: flagReason ?? undefined,
-      answers: { create: resolvedAnswers },
-    },
+  // Denormalize the resolved answers back to questionKey -> option keys.
+  // (TEXT answers have no option key; the standard template has no TEXT
+  // questions, but if one ever appears its text is preserved verbatim
+  // under a `text:` marker that aggregators skip as an unknown option.)
+  const optionById = new Map<string, { questionKey: string; optionKey: string }>();
+  for (const question of survey.questions) {
+    for (const option of question.options) {
+      optionById.set(option.id, { questionKey: question.key, optionKey: option.key });
+    }
+  }
+  const questionById = new Map(survey.questions.map((q) => [q.id, q.key]));
+  const denormalized: Record<string, string[]> = {};
+  for (const resolved of resolvedAnswers) {
+    const questionKey = questionById.get(resolved.questionId);
+    if (!questionKey) continue;
+    const list = (denormalized[questionKey] ??= []);
+    if (resolved.optionId) {
+      const option = optionById.get(resolved.optionId);
+      if (option) list.push(option.optionKey);
+    } else if (resolved.valueText) {
+      list.push(`text:${resolved.valueText}`);
+    }
+  }
+
+  const created = await createResponse({
+    surveyId,
+    constituencyId: survey.constituencyId!,
+    status,
+    dataSource: REAL_DATA_SOURCE,
+    ipHash,
+    fingerprint: fingerprintHash,
+    flagReason: flagReason ?? null,
+    answers: denormalized,
   });
 
   if (status !== "VALID") {
-    await prisma.moderationFlag.create({
-      data: {
+    // The response is already stored; a flag-write failure must not fail
+    // the submission, so log it instead of throwing.
+    try {
+      await createModerationFlag({
         responseId: created.id,
         reason: flagReason ?? "Flagged by automated checks.",
         severity: status === "REJECTED" ? "HIGH" : "MEDIUM",
-      },
-    });
+      });
+    } catch (error) {
+      console.error("Failed to write moderation flag for response", created.id, error);
+    }
   }
 
   return NextResponse.json({

@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getStateAndElection } from "@/lib/data";
-import { prisma } from "@/lib/prisma";
+import { getAllElections, getConstituenciesForElection, getConstituenciesForState, getDistrictsForState } from "@/lib/store/structural";
+import { loadResponsesForElection } from "@/lib/store/responses";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { ElectionOverviewHero } from "@/components/election/overview/ElectionOverviewHero";
@@ -23,11 +24,16 @@ import { displayStateName } from "@/lib/utils";
 async function resolveStateAndElection(stateSlug: string, electionParam: string) {
   const result = await getStateAndElection(stateSlug, electionParam);
   if (!result || result.election || !/^\d{4}$/.test(electionParam)) return result;
-  const election = await prisma.election.findFirst({
-    where: { stateId: result.state.id, year: Number(electionParam), isActive: true },
-    orderBy: { createdAt: "desc" },
-  });
-  return { state: result.state, election };
+  const elections = (await getAllElections())
+    .filter((e) => e.stateId === result.state.id && e.year === Number(electionParam) && e.isActive)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  const election = elections[0] ?? null;
+  return {
+    state: result.state,
+    election: election
+      ? { ...election, createdAt: new Date(election.createdAt), updatedAt: new Date(election.updatedAt), electionDate: election.electionDate ? new Date(election.electionDate) : null }
+      : null,
+  };
 }
 
 export async function generateMetadata({
@@ -66,14 +72,13 @@ export default async function ElectionPage({
 
   const [electionConstituencyCount, stateConstituencyCount, districtCount, participantCount, respondingAreas] =
     await Promise.all([
-      prisma.electionConstituency.count({ where: { electionId: election.id, isActive: true } }),
-      prisma.constituency.count({ where: { stateId: state.id } }),
-      prisma.district.count({ where: { stateId: state.id } }),
-      prisma.surveyResponse.count({ where: { status: "VALID", survey: { electionId: election.id } } }),
-      prisma.surveyResponse.groupBy({
-        by: ["constituencyId"],
-        where: { status: "VALID", survey: { electionId: election.id } },
-      }),
+      getConstituenciesForElection(election.id).then((cs) => cs.length),
+      getConstituenciesForState(state.id).then((cs) => cs.length),
+      getDistrictsForState(state.id).then((ds) => ds.length),
+      loadResponsesForElection(election.id, { status: "VALID" }).then((rs) => rs.length),
+      loadResponsesForElection(election.id, { status: "VALID" }).then(
+        (rs) => new Set(rs.map((r) => r.constituencyId)).size
+      ),
     ]);
 
   const data: ElectionOverviewData = {
@@ -86,7 +91,7 @@ export default async function ElectionPage({
     // Seats linked to this election; falls back to the state's seat count
     // only if the election has no constituency links yet.
     constituencyCount: electionConstituencyCount || stateConstituencyCount,
-    surveyedAreaCount: respondingAreas.length,
+    surveyedAreaCount: respondingAreas,
     participantCount,
     links: {
       constituencies: `${electionPath(state.slug, election.slug)}/constituencies`,

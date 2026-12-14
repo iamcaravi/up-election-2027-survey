@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { apiServerError } from "@/lib/api-errors";
-import { prisma } from "@/lib/prisma";
+import { getStateAndElection } from "@/lib/data";
+import { getDistrictBySlug } from "@/lib/store/structural";
 import { getPublicStatewideResults } from "@/lib/public-statewide-results";
 
 // Mirrors /api/constituencies/[slug]/results — same state-scoped slug lookup,
@@ -16,23 +17,16 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
   }
 
   try {
-    const state = await prisma.state.findUnique({ where: { slug: stateSlug } });
-    if (!state) return NextResponse.json({ error: "Not found" }, { status: 404 });
-
-    const election = electionSlug
-      ? await prisma.election.findUnique({ where: { stateId_slug: { stateId: state.id, slug: electionSlug } } })
-      : await prisma.election.findFirst({ where: { stateId: state.id, isActive: true }, orderBy: { year: "desc" } });
-    if (!election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const stateAndElection = await getStateAndElection(stateSlug, electionSlug ?? undefined);
+    if (!stateAndElection || !stateAndElection.election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const { state, election } = stateAndElection;
 
     // District slug is only unique within a state, so it must be resolved
     // scoped to the resolved state — never globally.
-    const district = await prisma.district.findUnique({
-      where: { stateId_slug: { stateId: state.id, slug } },
-      select: { id: true, name: true, slug: true },
-    });
+    const district = await getDistrictBySlug(state.id, slug);
     if (!district) return NextResponse.json({ error: "Not found" }, { status: 404 });
 
-    const results = await getPublicStatewideResults(election.id, district);
+    const results = await getPublicStatewideResults(election.id, { id: district.id, name: district.name, slug: district.slug });
     if (!results) return NextResponse.json({ error: "Not found" }, { status: 404 });
 
     return NextResponse.json(results, { headers: { "Cache-Control": "no-store" } });

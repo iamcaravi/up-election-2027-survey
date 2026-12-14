@@ -1,7 +1,9 @@
 import "server-only";
 
 import { randomUUID } from "node:crypto";
-import { prisma } from "./prisma";
+import { getActiveElectionForState, getAllConstituencies, getConstituencyById, getSurveyForConstituency } from "./store/structural";
+import { appendResponses, deleteResponses } from "./store/responses";
+import type { StoredResponse } from "./store/types";
 
 // Admin-generated demo/testing dataset — see the "Demo Data Mode" admin
 // screen (src/app/admin/synthetic-data/page.tsx). Every row this module
@@ -110,78 +112,35 @@ function expandShuffled(counts: Record<string, number>): string[] {
   return arr;
 }
 
-async function batchCreate<T>(
-  model: { createMany: (args: { data: T[] }) => Promise<unknown> },
-  rows: T[],
-  batchSize: number
-) {
-  for (let i = 0; i < rows.length; i += batchSize) {
-    await model.createMany({ data: rows.slice(i, i + batchSize) });
-  }
-}
-
-interface QuestionOptionMap {
-  questionId: string;
-  optionIdByKey: Record<string, string>;
-}
-
-async function getQuestionOptionMaps(surveyId: string): Promise<Partial<Record<GeneratedQuestionKey, QuestionOptionMap>>> {
-  const questions = await prisma.surveyQuestion.findMany({
-    where: { surveyId, key: { in: [...GENERATED_QUESTION_KEYS] } },
-    include: { options: { select: { id: true, key: true } } },
-  });
-  const map: Partial<Record<GeneratedQuestionKey, QuestionOptionMap>> = {};
-  for (const question of questions) {
-    map[question.key as GeneratedQuestionKey] = {
-      questionId: question.id,
-      optionIdByKey: Object.fromEntries(question.options.map((o) => [o.key, o.id])),
-    };
-  }
-  return map;
-}
-
 /** Deletes only this constituency's synthetic (never real) responses — used before regenerating so "Regenerate One Constituency" is idempotent. */
 export async function clearSyntheticDataForConstituency(constituencyId: string): Promise<number> {
-  const responses = await prisma.surveyResponse.findMany({
-    where: { constituencyId, dataSource: SYNTHETIC_DATA_SOURCE },
-    select: { id: true },
-  });
-  if (responses.length === 0) return 0;
-  const ids = responses.map((r) => r.id);
-  await prisma.surveyAnswer.deleteMany({ where: { responseId: { in: ids } } });
-  await prisma.surveyResponse.deleteMany({ where: { id: { in: ids } } });
-  return ids.length;
+  return deleteResponses((r) => r.constituencyId === constituencyId && r.dataSource === SYNTHETIC_DATA_SOURCE);
 }
 
-/** Deletes every synthetic response/answer in the database, in id-batches (never touches real responses). */
+/** Deletes every synthetic response in the store, in month-file batches (never touches real responses). */
 export async function clearAllSyntheticData(): Promise<number> {
-  let totalDeleted = 0;
-  for (;;) {
-    const batch = await prisma.surveyResponse.findMany({
-      where: { dataSource: SYNTHETIC_DATA_SOURCE },
-      select: { id: true },
-      take: 1000,
-    });
-    if (batch.length === 0) break;
-    const ids = batch.map((r) => r.id);
-    await prisma.surveyAnswer.deleteMany({ where: { responseId: { in: ids } } });
-    await prisma.surveyResponse.deleteMany({ where: { id: { in: ids } } });
-    totalDeleted += ids.length;
-  }
-  return totalDeleted;
+  return deleteResponses((r) => r.dataSource === SYNTHETIC_DATA_SOURCE);
 }
 
 /** Generates 500–1500 synthetic responses (party/issue/demographic answers) for one constituency's active survey. Replaces any synthetic data already there for that constituency. */
 export async function generateSyntheticDataForConstituency(constituencyId: string): Promise<{ constituencyId: string; responsesCreated: number } | null> {
-  const survey = await prisma.survey.findFirst({
-    where: { constituencyId },
-    orderBy: [{ isActive: "desc" }, { createdAt: "desc" }],
-  });
+  const constituency = await getConstituencyById(constituencyId);
+  if (!constituency) return null;
+  const election = await getActiveElectionForState(constituency.stateId);
+  if (!election) return null;
+  const survey = await getSurveyForConstituency(election.id, constituencyId);
   if (!survey) return null;
 
   await clearSyntheticDataForConstituency(constituencyId);
 
-  const qMap = await getQuestionOptionMaps(survey.id);
+  // Valid option keys per question — archetype weights can name parties
+  // that aren't options in this state's survey (e.g. sbsp in Punjab);
+  // those answers are skipped, exactly like the old optionId lookup did.
+  const validOptionKeys = new Map<string, Set<string>>();
+  for (const question of survey.questions) {
+    validOptionKeys.set(question.key, new Set(question.options.map((o) => o.key)));
+  }
+
   const total = randomInt(500, 1500);
 
   const partyCounts = distributeCounts(withNoise(pickArchetype()), total);
@@ -203,40 +162,40 @@ export async function generateSyntheticDataForConstituency(constituencyId: strin
   const now = Date.now();
   const thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
 
-  const responseRows: { id: string; surveyId: string; constituencyId: string; status: string; dataSource: string; createdAt: Date }[] = [];
-  const answerRows: { id: string; responseId: string; questionId: string; optionId: string }[] = [];
-
+  const rows: StoredResponse[] = [];
   for (let i = 0; i < total; i++) {
-    const responseId = randomUUID();
-    responseRows.push({
-      id: responseId,
+    const answers: Record<string, string[]> = {};
+    for (const key of GENERATED_QUESTION_KEYS) {
+      const optionKey = assignments[key][i];
+      if (!validOptionKeys.get(key)?.has(optionKey)) continue;
+      // top_issue is MULTIPLE_CHOICE in the template but the generator
+      // assigns exactly one issue per response, matching the old rows.
+      answers[key] = [optionKey];
+    }
+    rows.push({
+      id: randomUUID(),
       surveyId: survey.id,
       constituencyId,
       status: "VALID",
       dataSource: SYNTHETIC_DATA_SOURCE,
-      createdAt: new Date(now - Math.floor(Math.random() * thirtyDaysMs)),
+      createdAt: new Date(now - Math.floor(Math.random() * thirtyDaysMs)).toISOString(),
+      ipHash: null,
+      fingerprint: null,
+      flagReason: null,
+      answers,
     });
-
-    for (const key of GENERATED_QUESTION_KEYS) {
-      const questionMap = qMap[key];
-      const optionKey = assignments[key][i];
-      const optionId = questionMap?.optionIdByKey[optionKey];
-      if (!questionMap || !optionId) continue;
-      answerRows.push({ id: randomUUID(), responseId, questionId: questionMap.questionId, optionId });
-    }
   }
 
-  await batchCreate(prisma.surveyResponse, responseRows, 2000);
-  await batchCreate(prisma.surveyAnswer, answerRows, 3000);
+  await appendResponses(rows);
 
   return { constituencyId, responsesCreated: total };
 }
 
-/** Regenerates synthetic data for every constituency in the state. Sequential (SQLite is single-writer) — expect this to take a few minutes across all 403 seats. */
+/** Regenerates synthetic data for every constituency in the store. Sequential — expect this to take a few minutes across all 940 seats. */
 export async function generateSyntheticDataForAllConstituencies(
   onProgress?: (done: number, totalConstituencies: number, lastConstituencyId: string) => void
 ): Promise<{ constituenciesProcessed: number; responsesCreated: number }> {
-  const constituencies = await prisma.constituency.findMany({ select: { id: true } });
+  const constituencies = await getAllConstituencies();
   let responsesCreated = 0;
   let done = 0;
   for (const { id } of constituencies) {

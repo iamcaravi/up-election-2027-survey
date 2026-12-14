@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getStateAndElection, getDistrictBySlug, getSiteSetting } from "@/lib/data";
-import { prisma } from "@/lib/prisma";
+import { getSurveyRowsForElection } from "@/lib/store/structural";
+import { loadResponsesForElection } from "@/lib/store/responses";
 import { Container } from "@/components/ui/Container";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { DistrictDetailHero } from "@/components/district/detail/DistrictDetailHero";
@@ -65,20 +66,19 @@ export default async function DistrictPage({
   // the site's active real/demo data source), so the numbers here agree
   // with what a constituency's results page shows.
   const isSynthetic = await getSiteSetting<boolean>(SYNTHETIC_DATA_MODE_KEY, false);
+  const activeDataSource = isSynthetic ? SYNTHETIC_DATA_SOURCE : REAL_DATA_SOURCE;
   const [responseGroups, activeSurveyCount, mlaList] = await Promise.all([
-    prisma.surveyResponse.groupBy({
-      by: ["constituencyId"],
-      where: {
-        status: ELIGIBLE_RESPONSE_STATUS,
-        dataSource: isSynthetic ? SYNTHETIC_DATA_SOURCE : REAL_DATA_SOURCE,
-        survey: { electionId: election.id },
-        constituencyId: { in: constituencyIds },
-      },
-      _count: { _all: true },
+    loadResponsesForElection(election.id, { dataSource: activeDataSource, status: ELIGIBLE_RESPONSE_STATUS }).then((rows) => {
+      const counts = new Map<string, number>();
+      for (const r of rows) {
+        if (!constituencyIds.includes(r.constituencyId)) continue;
+        counts.set(r.constituencyId, (counts.get(r.constituencyId) ?? 0) + 1);
+      }
+      return [...counts.entries()].map(([constituencyId, count]) => ({ constituencyId, _count: { _all: count } }));
     }),
-    prisma.survey.count({
-      where: { electionId: election.id, constituencyId: { in: constituencyIds }, status: "ACTIVE", isActive: true },
-    }),
+    getSurveyRowsForElection(election.id).then(
+      (rows) => rows.filter((r) => constituencyIds.includes(r.constituencyId ?? "") && r.status === "ACTIVE" && r.isActive).length
+    ),
     Promise.all(
       district.constituencies.map((c) =>
         getCurrentMlaForConstituency(

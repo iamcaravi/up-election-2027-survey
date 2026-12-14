@@ -8,7 +8,7 @@ import { getPartyLogoUrl, getPartyDisplayName } from "@/lib/party-logos";
 import { getIssueIcon } from "@/lib/survey-issue-icons";
 import { buildPageMetadata } from "@/lib/seo";
 import { getServerLocale } from "@/lib/i18n/locale-cookie";
-import { prisma } from "@/lib/prisma";
+import { loadResponsesForScope } from "@/lib/store/responses";
 import { displayStateName } from "@/lib/utils";
 import { getDistrictDisplayName } from "@/lib/district-hindi";
 import { getConstituencyDisplayName } from "@/lib/constituency-hindi";
@@ -45,13 +45,12 @@ export default async function SurveyPage({
   if (!constituency) notFound();
 
   const locale = await getServerLocale();
-  const [survey, currentMla, validResponseCount] = await Promise.all([
+  const [survey, currentMla, validResponses] = await Promise.all([
     getFullSurveyForConstituency(constituency.id, election.id),
     getCurrentMlaForConstituency(constituency, election.id),
-    prisma.surveyResponse.count({
-      where: { constituencyId: constituency.id, status: "VALID" },
-    }),
+    loadResponsesForScope({ constituencyId: constituency.id, status: "VALID" }),
   ]);
+  const validResponseCount = validResponses.length;
   if (!survey) notFound();
 
   const basePath = electionPath(state.slug, election.slug);

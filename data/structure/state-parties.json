@@ -1,0 +1,164 @@
+[
+  {
+    "stateId": "state:uttar-pradesh",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:uttar-pradesh",
+    "partyId": "party:sp",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:uttar-pradesh",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:uttar-pradesh",
+    "partyId": "party:bsp",
+    "isFeatured": true,
+    "displayOrder": 3
+  },
+  {
+    "stateId": "state:uttar-pradesh",
+    "partyId": "party:rld",
+    "isFeatured": true,
+    "displayOrder": 4
+  },
+  {
+    "stateId": "state:punjab",
+    "partyId": "party:aap",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:punjab",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:punjab",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:punjab",
+    "partyId": "party:sad",
+    "isFeatured": true,
+    "displayOrder": 3
+  },
+  {
+    "stateId": "state:uttarakhand",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:uttarakhand",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:uttarakhand",
+    "partyId": "party:aap",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:uttarakhand",
+    "partyId": "party:bsp",
+    "isFeatured": true,
+    "displayOrder": 3
+  },
+  {
+    "stateId": "state:goa",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:goa",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:goa",
+    "partyId": "party:aap",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:goa",
+    "partyId": "party:mgp",
+    "isFeatured": true,
+    "displayOrder": 3
+  },
+  {
+    "stateId": "state:manipur",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:manipur",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:manipur",
+    "partyId": "party:npf",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:manipur",
+    "partyId": "party:npp",
+    "isFeatured": true,
+    "displayOrder": 3
+  },
+  {
+    "stateId": "state:himachal-pradesh",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:himachal-pradesh",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:himachal-pradesh",
+    "partyId": "party:aap",
+    "isFeatured": true,
+    "displayOrder": 2
+  },
+  {
+    "stateId": "state:gujarat",
+    "partyId": "party:bjp",
+    "isFeatured": true,
+    "displayOrder": 0
+  },
+  {
+    "stateId": "state:gujarat",
+    "partyId": "party:congress",
+    "isFeatured": true,
+    "displayOrder": 1
+  },
+  {
+    "stateId": "state:gujarat",
+    "partyId": "party:aap",
+    "isFeatured": true,
+    "displayOrder": 2
+  }
+]

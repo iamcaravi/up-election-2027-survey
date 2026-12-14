@@ -1,7 +1,7 @@
 import "server-only";
 
 import upCurrentMlasData from "../../data/up/current-mlas.json";
-import { prisma } from "./prisma";
+import { getCandidates, getConstituencyById, getPartyById, getPartyByShortName, getStateById } from "./store/structural";
 
 export interface CurrentMlaInfo {
   name: string | null;
@@ -77,12 +77,19 @@ export async function getCurrentMlaForConstituency(
   } | null = null;
 
   if (typeof constituencyIdOrObject === "string") {
-    const found = await prisma.constituency.findUnique({
-      where: { id: constituencyIdOrObject },
-      include: { state: { select: { slug: true, name: true } } },
-    });
+    const found = await getConstituencyById(constituencyIdOrObject);
     if (!found) return null;
-    constituency = found;
+    const state = await getStateById(found.stateId);
+    if (!state) return null;
+    constituency = {
+      id: found.id,
+      number: found.number,
+      name: found.name,
+      slug: found.slug,
+      state: { slug: state.slug, name: state.name },
+      currentMlaName: found.currentMlaName,
+      currentMlaParty: found.currentMlaParty,
+    };
   } else {
     if (constituencyIdOrObject.state) {
       constituency = {
@@ -95,36 +102,39 @@ export async function getCurrentMlaForConstituency(
         currentMlaParty: constituencyIdOrObject.currentMlaParty,
       };
     } else {
-      const found = await prisma.constituency.findUnique({
-        where: { id: constituencyIdOrObject.id },
-        include: { state: { select: { slug: true, name: true } } },
-      });
+      const found = await getConstituencyById(constituencyIdOrObject.id);
       if (!found) return null;
-      constituency = found;
+      const state = await getStateById(found.stateId);
+      if (!state) return null;
+      constituency = {
+        id: found.id,
+        number: found.number,
+        name: found.name,
+        slug: found.slug,
+        state: { slug: state.slug, name: state.name },
+        currentMlaName: found.currentMlaName,
+        currentMlaParty: found.currentMlaParty,
+      };
     }
   }
 
-  // 1. Check database Candidate table for verified sitting MLA (status: "INCUMBENT")
-  const dbCandidate = await prisma.candidate.findFirst({
-    where: {
-      constituencyId: constituency.id,
-      status: "INCUMBENT",
-      isActive: true,
-      electionId: electionId ? electionId : undefined,
-    },
-    include: {
-      party: true,
-    },
-    orderBy: { verified: "desc" },
+  // 1. Check the store's Candidate table for a verified sitting MLA (status: "INCUMBENT")
+  const dbCandidates = await getCandidates({
+    constituencyId: constituency.id,
+    status: "INCUMBENT",
+    isActive: true,
+    ...(electionId ? { electionId } : {}),
   });
+  const dbCandidate = dbCandidates.filter((c) => c.verified).sort((a, b) => Number(b.verified) - Number(a.verified))[0];
 
   if (dbCandidate && dbCandidate.verified) {
+    const party = dbCandidate.partyId ? await getPartyById(dbCandidate.partyId) : null;
     return {
       name: dbCandidate.name,
       nameHindi: dbCandidate.nameHindi,
-      party: dbCandidate.party?.nameEnglish ?? dbCandidate.party?.shortName ?? null,
-      partyHindi: dbCandidate.party?.nameHindi ?? null,
-      partyShortName: dbCandidate.party?.shortName ?? null,
+      party: party?.nameEnglish ?? party?.shortName ?? null,
+      partyHindi: party?.nameHindi ?? null,
+      partyShortName: party?.shortName ?? null,
       constituencyName: constituency.name,
       constituencyNumber: constituency.number,
       photoUrl: dbCandidate.photoVerified && dbCandidate.photoUrl ? dbCandidate.photoUrl : null,
@@ -139,12 +149,10 @@ export async function getCurrentMlaForConstituency(
     const upMlas = getUpRepoMlas();
     const repoMla = upMlas.get(constituency.number);
     if (repoMla && repoMla.verified) {
-      // Resolve party details if possible from database (cached in memory)
+      // Resolve party details if possible from the store (cached in memory)
       let party = cachedPartyByShortName.get(repoMla.partyShortName);
       if (party === undefined) {
-        party = await prisma.party.findFirst({
-          where: { shortName: repoMla.partyShortName },
-        });
+        party = await getPartyByShortName(repoMla.partyShortName);
         cachedPartyByShortName.set(repoMla.partyShortName, party);
       }
 

@@ -1,12 +1,23 @@
 import "server-only";
 
-import { prisma } from "./prisma";
 import { getSiteSetting } from "./data";
 import { ELIGIBLE_RESPONSE_STATUS, MLA_SATISFACTION_OPTIONS } from "./enums";
 import { REAL_DATA_SOURCE, SYNTHETIC_DATA_MODE_KEY, SYNTHETIC_DATA_SOURCE } from "./synthetic-data";
 import { displayStateName } from "./utils";
 import { getDistrictDisplayName } from "./district-hindi";
 import { getConstituencyDisplayName } from "./constituency-hindi";
+import {
+  getActiveElectionForState,
+  getAllStates,
+  getConstituenciesForDistrict,
+  getConstituenciesForState,
+  getConstituencyBySlug,
+  getDistrictsForState,
+  getOptionMeta,
+  getSurveyRowsForElection,
+} from "./store/structural";
+import { loadResponsesForElection } from "./store/responses";
+import type { StoredResponse } from "./store/types";
 import hi from "./i18n/locales/hi";
 import en from "./i18n/locales/en";
 
@@ -74,7 +85,7 @@ function dict(locale: Locale) {
 // ── Scope resolution ────────────────────────────────────────────────────────
 
 export async function resolveScope(input: ScopeParams, locale: Locale): Promise<ResolvedScope> {
-  const states = await prisma.state.findMany({ where: { isActive: true }, orderBy: { name: "asc" } });
+  const states = await getAllStates();
   const stateOptions = states.map((s) => ({ slug: s.slug, label: displayStateName(s.name, s.slug, locale) }));
   const empty: ResolvedScope = {
     level: "none",
@@ -89,21 +100,15 @@ export async function resolveScope(input: ScopeParams, locale: Locale): Promise<
   const state = input.state ? states.find((s) => s.slug === input.state) : undefined;
   if (!state) return empty;
 
-  const election = await prisma.election.findFirst({
-    where: { stateId: state.id, isActive: true },
-    orderBy: { year: "desc" },
-  });
-  const districts = await prisma.district.findMany({ where: { stateId: state.id }, orderBy: { name: "asc" } });
+  const election = await getActiveElectionForState(state.id);
+  const districts = await getDistrictsForState(state.id);
   const districtOptions = districts.map((d) => ({ slug: d.slug, label: getDistrictDisplayName(d.slug, d.name, locale) }));
 
   let district = input.district ? districts.find((d) => d.slug === input.district) : undefined;
   // A constituency link without a district (or with the wrong one) still
   // resolves: the district is inferred from the constituency itself.
   if (input.constituency) {
-    const c = await prisma.constituency.findUnique({
-      where: { stateId_slug: { stateId: state.id, slug: input.constituency } },
-      select: { districtId: true },
-    });
+    const c = await getConstituencyBySlug(state.id, input.constituency);
     if (c && (!district || district.id !== c.districtId)) district = districts.find((d) => d.id === c.districtId);
   }
 
@@ -118,10 +123,7 @@ export async function resolveScope(input: ScopeParams, locale: Locale): Promise<
   };
   if (!district) return base;
 
-  const constituencies = await prisma.constituency.findMany({
-    where: { districtId: district.id },
-    orderBy: { number: "asc" },
-  });
+  const constituencies = await getConstituenciesForDistrict(district.id);
   base.level = "district";
   base.params.district = district.slug;
   base.district = { id: district.id, slug: district.slug, name: getDistrictDisplayName(district.slug, district.name, locale) };
@@ -250,31 +252,11 @@ type RawResponse = {
 
 const QUESTION_KEYS_MUT: string[] = [...QUESTION_KEYS];
 
-const RESPONSE_SELECT = {
-  createdAt: true,
-  constituencyId: true,
-  constituency: { select: { districtId: true, stateId: true } },
-  answers: {
-    where: { optionId: { not: null }, question: { key: { in: QUESTION_KEYS_MUT } } },
-    select: {
-      question: { select: { key: true } },
-      option: {
-        select: {
-          key: true,
-          label: true,
-          order: true,
-          party: { select: { slug: true, shortName: true, colorHex: true, logoUrl: true, displayOrder: true } },
-        },
-      },
-    },
-  },
-};
-
 // Shared record/meta builder for both a single state's dataset and the
 // combined all-states dataset — the response → ResponseRecord mapping and
-// option-metadata accumulation are identical either way, only the Prisma
-// `where` clauses (and how many states' worth of districts/constituencies
-// are attached) differ between the two callers.
+// option-metadata accumulation are identical either way, only the scope
+// (and how many states' worth of districts/constituencies are attached)
+// differs between the two callers.
 function buildDataset(
   responses: RawResponse[],
   districts: { id: string; slug: string; name: string }[],
@@ -332,26 +314,54 @@ async function loadStateDataset(scope: ResolvedScope, locale: Locale): Promise<D
   const isSynthetic = await getSiteSetting<boolean>(SYNTHETIC_DATA_MODE_KEY, false);
   const dataSource = isSynthetic ? SYNTHETIC_DATA_SOURCE : REAL_DATA_SOURCE;
 
-  const responses = await prisma.surveyResponse.findMany({
-    where: {
-      status: ELIGIBLE_RESPONSE_STATUS,
-      dataSource,
-      survey: { electionId: scope.election.id },
-      constituency: { stateId: scope.state.id },
-    },
-    select: RESPONSE_SELECT,
-  });
-  const districts = await prisma.district.findMany({ where: { stateId: scope.state.id }, select: { id: true, slug: true, name: true } });
-  const constituencies = await prisma.constituency.findMany({
-    where: { stateId: scope.state.id },
-    select: { id: true, slug: true, name: true, number: true, districtId: true },
-  });
-  const activeSurveys = await prisma.survey.findMany({
-    where: { electionId: scope.election.id, status: "ACTIVE", isActive: true, constituencyId: { not: null } },
-    select: { constituencyId: true },
-  });
+  const rows = await loadResponsesForElection(scope.election.id, { dataSource, status: ELIGIBLE_RESPONSE_STATUS });
+  const districts = await getDistrictsForState(scope.state.id);
+  const constituencies = await getConstituenciesForState(scope.state.id);
+  const surveyRows = await getSurveyRowsForElection(scope.election.id);
+  const activeSurveys = surveyRows
+    .filter((s) => s.isActive && s.status === "ACTIVE")
+    .map((s) => ({ constituencyId: s.constituencyId }));
+  const areaByConstituency = new Map(constituencies.map((c) => [c.id, { districtId: c.districtId, stateId: c.stateId }]));
+  const responses = await toRawResponses(rows, areaByConstituency);
 
   return buildDataset(responses, districts, constituencies, activeSurveys, new Map([[scope.state.id, scope.state.name]]), 1, locale);
+}
+
+// Adapts denormalized store rows to the RawResponse shape buildDataset
+// expects (the same shape the old Prisma select produced). Option
+// metadata comes from the same enum/party sources the seed used; an
+// unknown option key (e.g. a retired party) drops that one answer, never
+// the respondent.
+const optionMetaCache = new Map<string, Awaited<ReturnType<typeof getOptionMeta>>>();
+
+async function toRawResponses(
+  rows: StoredResponse[],
+  areaByConstituency: Map<string, { districtId: string; stateId: string }>
+): Promise<RawResponse[]> {
+  const out: RawResponse[] = [];
+  for (const r of rows) {
+    const area = areaByConstituency.get(r.constituencyId);
+    if (!area) continue;
+    const answers: RawResponse["answers"] = [];
+    for (const [questionKey, optionKeys] of Object.entries(r.answers)) {
+      if (!QUESTION_KEYS_MUT.includes(questionKey)) continue;
+      for (const optionKey of optionKeys) {
+        const cacheKey = `${questionKey}:${optionKey}`;
+        let meta = optionMetaCache.get(cacheKey);
+        if (meta === undefined) {
+          meta = await getOptionMeta(questionKey, optionKey);
+          optionMetaCache.set(cacheKey, meta);
+        }
+        if (!meta) continue;
+        answers.push({
+          question: { key: questionKey },
+          option: { key: optionKey, label: meta.label, order: meta.order, party: meta.party },
+        });
+      }
+    }
+    out.push({ createdAt: new Date(r.createdAt), constituencyId: r.constituencyId, constituency: area, answers });
+  }
+  return out;
 }
 
 // Combined dataset across every active state's active election — used only
@@ -362,45 +372,41 @@ async function loadStateDataset(scope: ResolvedScope, locale: Locale): Promise<D
 // constituencies, active surveys) regardless of how many states exist —
 // never one query per state.
 async function loadAllStatesDataset(locale: Locale): Promise<Dataset | null> {
-  const states = await prisma.state.findMany({ where: { isActive: true }, select: { id: true, name: true, slug: true } });
+  const states = await getAllStates();
   if (states.length === 0) return null;
-  const stateIds = states.map((s) => s.id);
 
-  const elections = await prisma.election.findMany({
-    where: { stateId: { in: stateIds }, isActive: true },
-    orderBy: { year: "desc" },
-    select: { id: true, stateId: true },
-  });
   // One active election per state (the most recent, matching resolveScope's
-  // per-state `findFirst` ordered by year desc).
+  // per-state lookup).
   const electionIdByState = new Map<string, string>();
-  for (const e of elections) if (!electionIdByState.has(e.stateId)) electionIdByState.set(e.stateId, e.id);
+  for (const s of states) {
+    const election = await getActiveElectionForState(s.id);
+    if (election) electionIdByState.set(s.id, election.id);
+  }
   const electionIds = [...electionIdByState.values()];
   if (electionIds.length === 0) return null;
 
   const isSynthetic = await getSiteSetting<boolean>(SYNTHETIC_DATA_MODE_KEY, false);
   const dataSource = isSynthetic ? SYNTHETIC_DATA_SOURCE : REAL_DATA_SOURCE;
 
-  const responses = await prisma.surveyResponse.findMany({
-    where: {
-      status: ELIGIBLE_RESPONSE_STATUS,
-      dataSource,
-      survey: { electionId: { in: electionIds } },
-      constituency: { stateId: { in: stateIds } },
-    },
-    select: RESPONSE_SELECT,
-  });
-  const districts = await prisma.district.findMany({ where: { stateId: { in: stateIds } }, select: { id: true, slug: true, name: true } });
-  const constituencies = await prisma.constituency.findMany({
-    where: { stateId: { in: stateIds } },
-    select: { id: true, slug: true, name: true, number: true, districtId: true },
-  });
-  const activeSurveys = await prisma.survey.findMany({
-    where: { electionId: { in: electionIds }, status: "ACTIVE", isActive: true, constituencyId: { not: null } },
-    select: { constituencyId: true },
-  });
+  const rows: StoredResponse[] = [];
+  const districts: { id: string; slug: string; name: string }[] = [];
+  const constituencies: { id: string; slug: string; name: string; number: number; districtId: string; stateId: string }[] = [];
+  const activeSurveys: { constituencyId: string | null }[] = [];
+  for (const s of states) {
+    const electionId = electionIdByState.get(s.id);
+    if (!electionId) continue;
+    rows.push(...(await loadResponsesForElection(electionId, { dataSource, status: ELIGIBLE_RESPONSE_STATUS })));
+    districts.push(...(await getDistrictsForState(s.id)));
+    constituencies.push(...(await getConstituenciesForState(s.id)));
+    const surveyRows = await getSurveyRowsForElection(electionId);
+    activeSurveys.push(
+      ...surveyRows.filter((r) => r.isActive && r.status === "ACTIVE").map((r) => ({ constituencyId: r.constituencyId }))
+    );
+  }
 
   const stateNames = new Map(states.map((s) => [s.id, displayStateName(s.name, s.slug, locale)]));
+  const areaByConstituency = new Map(constituencies.map((c) => [c.id, { districtId: c.districtId, stateId: c.stateId }]));
+  const responses = await toRawResponses(rows, areaByConstituency);
   return buildDataset(responses, districts, constituencies, activeSurveys, stateNames, states.length, locale);
 }
 

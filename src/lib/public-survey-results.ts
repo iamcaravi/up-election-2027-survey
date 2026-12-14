@@ -1,6 +1,5 @@
 import "server-only";
 
-import { prisma } from "./prisma";
 import { getSiteSetting } from "./data";
 import { ELIGIBLE_RESPONSE_STATUS } from "./enums";
 import {
@@ -18,8 +17,9 @@ import {
   type ResultsVisibility,
 } from "./public-analytics-core";
 import { getCurrentMlaForConstituency, type CurrentMlaInfo } from "./current-mla";
-import { ensureMlaSatisfactionQuestion } from "./survey-template-data";
 import { REAL_DATA_SOURCE, SYNTHETIC_DATA_MODE_KEY, SYNTHETIC_DATA_SOURCE } from "./synthetic-data";
+import { getConstituencyById, getDistrictById, getElectionById, getStateById, getSurveyById, getSurveyForConstituency, getCandidates } from "./store/structural";
+import { loadResponsesForScope } from "./store/responses";
 
 const PUBLIC_DEMOGRAPHIC_KEYS = ["gender", "age_group", "social_category", "religion", "top_issue"] as const;
 
@@ -68,19 +68,16 @@ export async function getPublicSurveyResults(
   constituencyId: string,
   surveyId?: string
 ): Promise<PublicSurveyResultsDto | null> {
-  const survey = surveyId
-    ? await prisma.survey.findUnique({
-        where: { id: surveyId },
-        include: publicSurveyInclude,
-      })
-    : await prisma.survey.findFirst({
-        where: { electionId, constituencyId },
-        orderBy: [{ isActive: "desc" }, { createdAt: "desc" }],
-        include: publicSurveyInclude,
-      });
-  if (!survey || survey.electionId !== electionId || survey.constituencyId !== constituencyId || !survey.constituency) {
+  const survey = surveyId ? await getSurveyById(surveyId) : await getSurveyForConstituency(electionId, constituencyId);
+  if (!survey || survey.electionId !== electionId || survey.constituencyId !== constituencyId || !survey.constituencyId) {
     return null;
   }
+  const election = await getElectionById(electionId);
+  const constituency = await getConstituencyById(constituencyId);
+  if (!election || !constituency) return null;
+  const state = await getStateById(election.stateId);
+  const district = await getDistrictById(constituency.districtId);
+  if (!state || !district) return null;
 
   // Results are shown from the very first valid response — there is no
   // minimum-sample-size gate on public results, so the "privacy cell" floor
@@ -99,14 +96,14 @@ export async function getPublicSurveyResults(
       id: survey.id,
       title: survey.title,
       status: survey.status,
-      startsAt: survey.startsAt?.toISOString() ?? null,
-      endsAt: survey.endsAt?.toISOString() ?? null,
+      startsAt: survey.startsAt,
+      endsAt: survey.endsAt,
     },
     context: {
-      state: { name: survey.election.state.name, slug: survey.election.state.slug },
-      election: { name: survey.election.name, slug: survey.election.slug, year: survey.election.year },
-      district: { name: survey.constituency.district.name, slug: survey.constituency.district.slug },
-      constituency: { name: survey.constituency.name, slug: survey.constituency.slug },
+      state: { name: state.name, slug: state.slug },
+      election: { name: election.name, slug: election.slug, year: election.year },
+      district: { name: district.name, slug: district.slug },
+      constituency: { name: constituency.name, slug: constituency.slug },
     },
     visibility,
     methodology: {
@@ -118,7 +115,7 @@ export async function getPublicSurveyResults(
     },
   };
 
-  const mla = await getCurrentMlaForConstituency(survey.constituency.id, electionId);
+  const mla = await getCurrentMlaForConstituency(survey.constituencyId, electionId);
 
   if (visibility.state === "hidden") {
     return {
@@ -138,20 +135,10 @@ export async function getPublicSurveyResults(
     };
   }
 
-  let questions = survey.questions;
-  if (!questions.some((q) => q.key === "mla_satisfaction")) {
-    await ensureMlaSatisfactionQuestion(prisma, survey.id);
-    questions = await prisma.surveyQuestion.findMany({
-      where: { surveyId: survey.id },
-      include: {
-        options: {
-          where: { isActive: true },
-          include: { party: true },
-          orderBy: { order: "asc" },
-        },
-      },
-    });
-  }
+  // The MLA question is part of the survey template by construction, so
+  // there is no sync step here (the old ensureMlaSatisfactionQuestion
+  // write-on-read is gone).
+  const questions = survey.questions;
 
   const questionByKey = new Map(questions.map((question) => [question.key, question]));
   const partyQuestion = questionByKey.get("party_preference");
@@ -159,64 +146,58 @@ export async function getPublicSurveyResults(
   const mlaQuestion = questionByKey.get("mla_satisfaction");
   if (!partyQuestion || !candidateQuestion) return null;
 
-  const demographicQuestionIds = new Map(
+  // Keyed by plain string (not the PUBLIC_DEMOGRAPHIC_KEYS union): the
+  // aggregation loop below iterates raw answer keys from the store, which
+  // are strings, and must be able to probe this map with any of them.
+  const demographicQuestionIdByKey: Map<string, string> = new Map(
     PUBLIC_DEMOGRAPHIC_KEYS.flatMap((key) => {
       const question = questionByKey.get(key);
-      return question ? [[question.id, key] as const] : [];
+      return question ? [[key, question.id] as const] : [];
     })
   );
-  const mlaOptionIds = mlaQuestion ? mlaQuestion.options.map((option) => option.id) : [];
   const candidateRefs = candidateQuestion.options.flatMap((option) => option.candidateRef ? [option.candidateRef] : []);
 
-  // Serialize DB operations for the Cloudflare Worker/Neon runtime.
-  const responses = await prisma.surveyResponse.findMany({
-    where: { surveyId: survey.id, status: ELIGIBLE_RESPONSE_STATUS, dataSource: activeDataSource },
-    select: { id: true, status: true, createdAt: true },
+  // All aggregates below come from the denormalized store rows for this
+  // survey — one in-memory pass over the eligible responses, the same
+  // shape the old Prisma queries produced.
+  const storedResponses = await loadResponsesForScope({
+    surveyId: survey.id,
+    dataSource: activeDataSource,
+    status: ELIGIBLE_RESPONSE_STATUS,
   });
-  const preferenceAnswers = await prisma.surveyAnswer.findMany({
-    where: {
-      response: { surveyId: survey.id, status: ELIGIBLE_RESPONSE_STATUS, dataSource: activeDataSource },
-      question: { key: { in: ["party_preference", "candidate_choice"] } },
-      optionId: { not: null },
-    },
-    select: { responseId: true, optionId: true, question: { select: { key: true } } },
-  });
+  const responses = storedResponses.map((r) => ({ id: r.id, status: r.status, createdAt: new Date(r.createdAt) }));
+
+  // optionId lookup: `${questionKey}:${optionKey}` -> option id.
+  const optionIdByKey = new Map<string, string>();
+  for (const question of questions) {
+    for (const option of question.options) {
+      optionIdByKey.set(`${question.key}:${option.key}`, option.id);
+    }
+  }
+
+  const preferenceAnswers: PublicPreferenceAnswerInput[] = [];
+  const demographicCountsMap = new Map<string, number>();
+  const mlaCountsMap = new Map<string, number>();
+  for (const r of storedResponses) {
+    for (const [questionKey, optionKeys] of Object.entries(r.answers)) {
+      for (const optionKey of optionKeys) {
+        const optionId = optionIdByKey.get(`${questionKey}:${optionKey}`);
+        if (!optionId) continue;
+        if (questionKey === "party_preference" || questionKey === "candidate_choice") {
+          preferenceAnswers.push({ responseId: r.id, optionId, questionKey });
+        } else if (demographicQuestionIdByKey.has(questionKey)) {
+          const questionId = demographicQuestionIdByKey.get(questionKey)!;
+          demographicCountsMap.set(`${questionId}:${optionId}`, (demographicCountsMap.get(`${questionId}:${optionId}`) ?? 0) + 1);
+        }
+        if (questionKey === "mla_satisfaction") {
+          mlaCountsMap.set(optionId, (mlaCountsMap.get(optionId) ?? 0) + 1);
+        }
+      }
+    }
+  }
+
   const candidates = candidateRefs.length
-    ? await prisma.candidate.findMany({
-        where: { id: { in: candidateRefs } },
-        select: {
-          id: true,
-          name: true,
-          nameHindi: true,
-          electionId: true,
-          constituencyId: true,
-          partyId: true,
-          status: true,
-          isActive: true,
-        },
-      })
-    : [];
-  const groupedDemographics = demographicQuestionIds.size
-    ? await prisma.surveyAnswer.groupBy({
-        by: ["questionId", "optionId"],
-        where: {
-          questionId: { in: Array.from(demographicQuestionIds.keys()) },
-          optionId: { not: null },
-          response: { surveyId: survey.id, status: ELIGIBLE_RESPONSE_STATUS, dataSource: activeDataSource },
-        },
-        _count: { _all: true },
-      })
-    : [];
-  const groupedMla = mlaOptionIds.length
-    ? await prisma.surveyAnswer.groupBy({
-        by: ["optionId"],
-        where: {
-          questionId: mlaQuestion!.id,
-          optionId: { not: null },
-          response: { surveyId: survey.id, status: ELIGIBLE_RESPONSE_STATUS, dataSource: activeDataSource },
-        },
-        _count: { _all: true },
-      })
+    ? (await getCandidates({ electionId, constituencyId })).filter((c) => candidateRefs.includes(c.id))
     : [];
 
   const partyOptions: PublicPartyOptionInput[] = partyQuestion.options.map((option) => ({
@@ -248,14 +229,16 @@ export async function getPublicSurveyResults(
     partyId: option.partyId,
     candidateRef: option.candidateRef,
   }));
-  const safePreferenceAnswers: PublicPreferenceAnswerInput[] = preferenceAnswers.flatMap((answer) => {
-    if (!answer.optionId || (answer.question.key !== "party_preference" && answer.question.key !== "candidate_choice")) return [];
-    return [{ responseId: answer.responseId, optionId: answer.optionId, questionKey: answer.question.key }];
-  });
-  const demographicCounts: PublicDemographicCountInput[] = groupedDemographics.flatMap((group) => {
-    const questionKey = demographicQuestionIds.get(group.questionId);
-    if (!questionKey || !group.optionId) return [];
-    return [{ questionKey, optionId: group.optionId, count: group._count._all }];
+  const safePreferenceAnswers: PublicPreferenceAnswerInput[] = preferenceAnswers;
+  const demographicCounts: PublicDemographicCountInput[] = [...demographicCountsMap.entries()].flatMap(([key, count]) => {
+    const [questionId, optionId] = key.split(":");
+    const foundKey = [...demographicQuestionIdByKey.entries()].find(([, id]) => id === questionId)?.[0];
+    if (!foundKey || !optionId) return [];
+    // The map was built only from PUBLIC_DEMOGRAPHIC_KEYS, so every key in
+    // it is a valid demographic key — this guard just proves it to the
+    // type checker (the map itself is keyed by plain string, see above).
+    if (!(PUBLIC_DEMOGRAPHIC_KEYS as readonly string[]).includes(foundKey)) return [];
+    return [{ questionKey: foundKey as (typeof PUBLIC_DEMOGRAPHIC_KEYS)[number], optionId, count }];
   });
   const demographicOptions: PublicDemographicOptionInput[] = PUBLIC_DEMOGRAPHIC_KEYS.flatMap((questionKey) =>
     questionByKey.get(questionKey)?.options.map((option) => ({
@@ -268,10 +251,7 @@ export async function getPublicSurveyResults(
     })) ?? []
   );
 
-  const mlaSatisfactionCounts = groupedMla.flatMap((group) => {
-    if (!group.optionId) return [];
-    return [{ optionId: group.optionId, count: group._count._all }];
-  });
+  const mlaSatisfactionCounts = [...mlaCountsMap.entries()].map(([optionId, count]) => ({ optionId, count }));
   const mlaSatisfactionOptions = mlaQuestion?.options.map((option) => ({
     id: option.id,
     key: option.key,
@@ -332,17 +312,3 @@ export async function getPublicSurveyResults(
     analytics,
   };
 }
-
-const publicSurveyInclude = {
-  election: { include: { state: true } },
-  constituency: { include: { district: true } },
-  questions: {
-    include: {
-      options: {
-        where: { isActive: true },
-        include: { party: true },
-        orderBy: { order: "asc" as const },
-      },
-    },
-  },
-} as const;

@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "district:uttar-pradesh:agra",
+    "stateId": "state:uttar-pradesh",
+    "name": "Agra",
+    "slug": "agra",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:aligarh",
+    "stateId": "state:uttar-pradesh",
+    "name": "Aligarh",
+    "slug": "aligarh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:ambedkar-nagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Ambedkar Nagar",
+    "slug": "ambedkar-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:amethi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Amethi",
+    "slug": "amethi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:amroha",
+    "stateId": "state:uttar-pradesh",
+    "name": "Amroha",
+    "slug": "amroha",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:auraiya",
+    "stateId": "state:uttar-pradesh",
+    "name": "Auraiya",
+    "slug": "auraiya",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:ayodhya",
+    "stateId": "state:uttar-pradesh",
+    "name": "Ayodhya",
+    "slug": "ayodhya",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:azamgarh",
+    "stateId": "state:uttar-pradesh",
+    "name": "Azamgarh",
+    "slug": "azamgarh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bagpat",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bagpat",
+    "slug": "bagpat",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bahraich",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bahraich",
+    "slug": "bahraich",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:ballia",
+    "stateId": "state:uttar-pradesh",
+    "name": "Ballia",
+    "slug": "ballia",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:balrampur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Balrampur",
+    "slug": "balrampur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:banda",
+    "stateId": "state:uttar-pradesh",
+    "name": "Banda",
+    "slug": "banda",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:barabanki",
+    "stateId": "state:uttar-pradesh",
+    "name": "Barabanki",
+    "slug": "barabanki",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bareilly",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bareilly",
+    "slug": "bareilly",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:basti",
+    "stateId": "state:uttar-pradesh",
+    "name": "Basti",
+    "slug": "basti",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bhadohi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bhadohi",
+    "slug": "bhadohi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bijnor",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bijnor",
+    "slug": "bijnor",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:budaun",
+    "stateId": "state:uttar-pradesh",
+    "name": "Budaun",
+    "slug": "budaun",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:bulandshahr",
+    "stateId": "state:uttar-pradesh",
+    "name": "Bulandshahr",
+    "slug": "bulandshahr",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:chandauli",
+    "stateId": "state:uttar-pradesh",
+    "name": "Chandauli",
+    "slug": "chandauli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:chitrakoot",
+    "stateId": "state:uttar-pradesh",
+    "name": "Chitrakoot",
+    "slug": "chitrakoot",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:deoria",
+    "stateId": "state:uttar-pradesh",
+    "name": "Deoria",
+    "slug": "deoria",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:etah",
+    "stateId": "state:uttar-pradesh",
+    "name": "Etah",
+    "slug": "etah",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:etawah",
+    "stateId": "state:uttar-pradesh",
+    "name": "Etawah",
+    "slug": "etawah",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:farrukhabad",
+    "stateId": "state:uttar-pradesh",
+    "name": "Farrukhabad",
+    "slug": "farrukhabad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:fatehpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Fatehpur",
+    "slug": "fatehpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:firozabad",
+    "stateId": "state:uttar-pradesh",
+    "name": "Firozabad",
+    "slug": "firozabad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:gautam-budh-nagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Gautam Budh Nagar",
+    "slug": "gautam-budh-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:ghaziabad",
+    "stateId": "state:uttar-pradesh",
+    "name": "Ghaziabad",
+    "slug": "ghaziabad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:ghazipur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Ghazipur",
+    "slug": "ghazipur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:gonda",
+    "stateId": "state:uttar-pradesh",
+    "name": "Gonda",
+    "slug": "gonda",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:gorakhpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Gorakhpur",
+    "slug": "gorakhpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:hamirpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Hamirpur",
+    "slug": "hamirpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:hapur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Hapur",
+    "slug": "hapur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:hardoi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Hardoi",
+    "slug": "hardoi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:hathras",
+    "stateId": "state:uttar-pradesh",
+    "name": "Hathras",
+    "slug": "hathras",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:jalaun",
+    "stateId": "state:uttar-pradesh",
+    "name": "Jalaun",
+    "slug": "jalaun",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:jaunpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Jaunpur",
+    "slug": "jaunpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:jhansi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Jhansi",
+    "slug": "jhansi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kannauj",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kannauj",
+    "slug": "kannauj",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kanpur-dehat",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kanpur Dehat",
+    "slug": "kanpur-dehat",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kanpur-nagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kanpur Nagar",
+    "slug": "kanpur-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kasganj",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kasganj",
+    "slug": "kasganj",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kaushambi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kaushambi",
+    "slug": "kaushambi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:kushinagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Kushinagar",
+    "slug": "kushinagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:lakhimpur-kheri",
+    "stateId": "state:uttar-pradesh",
+    "name": "Lakhimpur Kheri",
+    "slug": "lakhimpur-kheri",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:lalitpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Lalitpur",
+    "slug": "lalitpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:lucknow",
+    "stateId": "state:uttar-pradesh",
+    "name": "Lucknow",
+    "slug": "lucknow",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:maharajganj",
+    "stateId": "state:uttar-pradesh",
+    "name": "Maharajganj",
+    "slug": "maharajganj",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:mahoba",
+    "stateId": "state:uttar-pradesh",
+    "name": "Mahoba",
+    "slug": "mahoba",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:mainpuri",
+    "stateId": "state:uttar-pradesh",
+    "name": "Mainpuri",
+    "slug": "mainpuri",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:mathura",
+    "stateId": "state:uttar-pradesh",
+    "name": "Mathura",
+    "slug": "mathura",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:mau",
+    "stateId": "state:uttar-pradesh",
+    "name": "Mau",
+    "slug": "mau",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:meerut",
+    "stateId": "state:uttar-pradesh",
+    "name": "Meerut",
+    "slug": "meerut",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:mirzapur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Mirzapur",
+    "slug": "mirzapur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:moradabad",
+    "stateId": "state:uttar-pradesh",
+    "name": "Moradabad",
+    "slug": "moradabad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:muzaffarnagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Muzaffarnagar",
+    "slug": "muzaffarnagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:pilibhit",
+    "stateId": "state:uttar-pradesh",
+    "name": "Pilibhit",
+    "slug": "pilibhit",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:pratapgarh",
+    "stateId": "state:uttar-pradesh",
+    "name": "Pratapgarh",
+    "slug": "pratapgarh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:prayagraj",
+    "stateId": "state:uttar-pradesh",
+    "name": "Prayagraj",
+    "slug": "prayagraj",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:raebareli",
+    "stateId": "state:uttar-pradesh",
+    "name": "Raebareli",
+    "slug": "raebareli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:rampur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Rampur",
+    "slug": "rampur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:saharanpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Saharanpur",
+    "slug": "saharanpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:sambhal",
+    "stateId": "state:uttar-pradesh",
+    "name": "Sambhal",
+    "slug": "sambhal",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:sant-kabir-nagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Sant Kabir Nagar",
+    "slug": "sant-kabir-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:shahjahanpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Shahjahanpur",
+    "slug": "shahjahanpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:shamli",
+    "stateId": "state:uttar-pradesh",
+    "name": "Shamli",
+    "slug": "shamli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:shrawasti",
+    "stateId": "state:uttar-pradesh",
+    "name": "Shrawasti",
+    "slug": "shrawasti",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:siddharthnagar",
+    "stateId": "state:uttar-pradesh",
+    "name": "Siddharthnagar",
+    "slug": "siddharthnagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:sitapur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Sitapur",
+    "slug": "sitapur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:sonbhadra",
+    "stateId": "state:uttar-pradesh",
+    "name": "Sonbhadra",
+    "slug": "sonbhadra",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:sultanpur",
+    "stateId": "state:uttar-pradesh",
+    "name": "Sultanpur",
+    "slug": "sultanpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:unnao",
+    "stateId": "state:uttar-pradesh",
+    "name": "Unnao",
+    "slug": "unnao",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttar-pradesh:varanasi",
+    "stateId": "state:uttar-pradesh",
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:amritsar",
+    "stateId": "state:punjab",
+    "name": "Amritsar",
+    "slug": "amritsar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:barnala",
+    "stateId": "state:punjab",
+    "name": "Barnala",
+    "slug": "barnala",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:bathinda",
+    "stateId": "state:punjab",
+    "name": "Bathinda",
+    "slug": "bathinda",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:faridkot",
+    "stateId": "state:punjab",
+    "name": "Faridkot",
+    "slug": "faridkot",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:fatehgarh-sahib",
+    "stateId": "state:punjab",
+    "name": "Fatehgarh Sahib",
+    "slug": "fatehgarh-sahib",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:fazilka",
+    "stateId": "state:punjab",
+    "name": "Fazilka",
+    "slug": "fazilka",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:firozpur",
+    "stateId": "state:punjab",
+    "name": "Firozpur",
+    "slug": "firozpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:gurdaspur",
+    "stateId": "state:punjab",
+    "name": "Gurdaspur",
+    "slug": "gurdaspur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:hoshiarpur",
+    "stateId": "state:punjab",
+    "name": "Hoshiarpur",
+    "slug": "hoshiarpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:jalandhar",
+    "stateId": "state:punjab",
+    "name": "Jalandhar",
+    "slug": "jalandhar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:kapurthala",
+    "stateId": "state:punjab",
+    "name": "Kapurthala",
+    "slug": "kapurthala",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:ludhiana",
+    "stateId": "state:punjab",
+    "name": "Ludhiana",
+    "slug": "ludhiana",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:malerkotla",
+    "stateId": "state:punjab",
+    "name": "Malerkotla",
+    "slug": "malerkotla",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:mansa",
+    "stateId": "state:punjab",
+    "name": "Mansa",
+    "slug": "mansa",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:moga",
+    "stateId": "state:punjab",
+    "name": "Moga",
+    "slug": "moga",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:mohali",
+    "stateId": "state:punjab",
+    "name": "Mohali",
+    "slug": "mohali",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:pathankot",
+    "stateId": "state:punjab",
+    "name": "Pathankot",
+    "slug": "pathankot",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:patiala",
+    "stateId": "state:punjab",
+    "name": "Patiala",
+    "slug": "patiala",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:rupnagar",
+    "stateId": "state:punjab",
+    "name": "Rupnagar",
+    "slug": "rupnagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:s-b-s-nagar",
+    "stateId": "state:punjab",
+    "name": "S.B.S. Nagar",
+    "slug": "s-b-s-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:sangrur",
+    "stateId": "state:punjab",
+    "name": "Sangrur",
+    "slug": "sangrur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:sri-muktsar-sahib",
+    "stateId": "state:punjab",
+    "name": "Sri Muktsar Sahib",
+    "slug": "sri-muktsar-sahib",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:punjab:tarn-taran",
+    "stateId": "state:punjab",
+    "name": "Tarn Taran",
+    "slug": "tarn-taran",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:almora",
+    "stateId": "state:uttarakhand",
+    "name": "Almora",
+    "slug": "almora",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:bageshwar",
+    "stateId": "state:uttarakhand",
+    "name": "Bageshwar",
+    "slug": "bageshwar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:chamoli",
+    "stateId": "state:uttarakhand",
+    "name": "Chamoli",
+    "slug": "chamoli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:champawat",
+    "stateId": "state:uttarakhand",
+    "name": "Champawat",
+    "slug": "champawat",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:dehradun",
+    "stateId": "state:uttarakhand",
+    "name": "Dehradun",
+    "slug": "dehradun",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:haridwar",
+    "stateId": "state:uttarakhand",
+    "name": "Haridwar",
+    "slug": "haridwar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:nainital",
+    "stateId": "state:uttarakhand",
+    "name": "Nainital",
+    "slug": "nainital",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:pauri-garhwal",
+    "stateId": "state:uttarakhand",
+    "name": "Pauri Garhwal",
+    "slug": "pauri-garhwal",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:pithoragarh",
+    "stateId": "state:uttarakhand",
+    "name": "Pithoragarh",
+    "slug": "pithoragarh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:rudraprayag",
+    "stateId": "state:uttarakhand",
+    "name": "Rudraprayag",
+    "slug": "rudraprayag",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:tehri-garhwal",
+    "stateId": "state:uttarakhand",
+    "name": "Tehri Garhwal",
+    "slug": "tehri-garhwal",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:udham-singh-nagar",
+    "stateId": "state:uttarakhand",
+    "name": "Udham Singh Nagar",
+    "slug": "udham-singh-nagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:uttarakhand:uttarkashi",
+    "stateId": "state:uttarakhand",
+    "name": "Uttarkashi",
+    "slug": "uttarkashi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:goa:north-goa",
+    "stateId": "state:goa",
+    "name": "North Goa",
+    "slug": "north-goa",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:goa:south-goa",
+    "stateId": "state:goa",
+    "name": "South Goa",
+    "slug": "south-goa",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:bishnupur",
+    "stateId": "state:manipur",
+    "name": "Bishnupur",
+    "slug": "bishnupur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:chandel",
+    "stateId": "state:manipur",
+    "name": "Chandel",
+    "slug": "chandel",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:churachandpur",
+    "stateId": "state:manipur",
+    "name": "Churachandpur",
+    "slug": "churachandpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:imphal-east",
+    "stateId": "state:manipur",
+    "name": "Imphal East",
+    "slug": "imphal-east",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:imphal-west",
+    "stateId": "state:manipur",
+    "name": "Imphal West",
+    "slug": "imphal-west",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:kakching",
+    "stateId": "state:manipur",
+    "name": "Kakching",
+    "slug": "kakching",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:kangpokpi",
+    "stateId": "state:manipur",
+    "name": "Kangpokpi",
+    "slug": "kangpokpi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:senapati",
+    "stateId": "state:manipur",
+    "name": "Senapati",
+    "slug": "senapati",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:tamenglong",
+    "stateId": "state:manipur",
+    "name": "Tamenglong",
+    "slug": "tamenglong",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:thoubal",
+    "stateId": "state:manipur",
+    "name": "Thoubal",
+    "slug": "thoubal",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:manipur:ukhrul",
+    "stateId": "state:manipur",
+    "name": "Ukhrul",
+    "slug": "ukhrul",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:bilaspur",
+    "stateId": "state:himachal-pradesh",
+    "name": "Bilaspur",
+    "slug": "bilaspur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:chamba",
+    "stateId": "state:himachal-pradesh",
+    "name": "Chamba",
+    "slug": "chamba",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:hamirpur",
+    "stateId": "state:himachal-pradesh",
+    "name": "Hamirpur",
+    "slug": "hamirpur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:kangra",
+    "stateId": "state:himachal-pradesh",
+    "name": "Kangra",
+    "slug": "kangra",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:kinnaur",
+    "stateId": "state:himachal-pradesh",
+    "name": "Kinnaur",
+    "slug": "kinnaur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:kullu",
+    "stateId": "state:himachal-pradesh",
+    "name": "Kullu",
+    "slug": "kullu",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:lahaul-and-spiti",
+    "stateId": "state:himachal-pradesh",
+    "name": "Lahaul and Spiti",
+    "slug": "lahaul-and-spiti",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:mandi",
+    "stateId": "state:himachal-pradesh",
+    "name": "Mandi",
+    "slug": "mandi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:shimla",
+    "stateId": "state:himachal-pradesh",
+    "name": "Shimla",
+    "slug": "shimla",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:sirmaur",
+    "stateId": "state:himachal-pradesh",
+    "name": "Sirmaur",
+    "slug": "sirmaur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:solan",
+    "stateId": "state:himachal-pradesh",
+    "name": "Solan",
+    "slug": "solan",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:himachal-pradesh:una",
+    "stateId": "state:himachal-pradesh",
+    "name": "Una",
+    "slug": "una",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:ahmedabad",
+    "stateId": "state:gujarat",
+    "name": "Ahmedabad",
+    "slug": "ahmedabad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:amreli",
+    "stateId": "state:gujarat",
+    "name": "Amreli",
+    "slug": "amreli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:anand",
+    "stateId": "state:gujarat",
+    "name": "Anand",
+    "slug": "anand",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:aravalli",
+    "stateId": "state:gujarat",
+    "name": "Aravalli",
+    "slug": "aravalli",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:banaskantha",
+    "stateId": "state:gujarat",
+    "name": "Banaskantha",
+    "slug": "banaskantha",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:bharuch",
+    "stateId": "state:gujarat",
+    "name": "Bharuch",
+    "slug": "bharuch",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:bhavnagar",
+    "stateId": "state:gujarat",
+    "name": "Bhavnagar",
+    "slug": "bhavnagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:botad",
+    "stateId": "state:gujarat",
+    "name": "Botad",
+    "slug": "botad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:chhota-udaipur",
+    "stateId": "state:gujarat",
+    "name": "Chhota Udaipur",
+    "slug": "chhota-udaipur",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:dahod",
+    "stateId": "state:gujarat",
+    "name": "Dahod",
+    "slug": "dahod",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:dang",
+    "stateId": "state:gujarat",
+    "name": "Dang",
+    "slug": "dang",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:devbhoomi-dwarka",
+    "stateId": "state:gujarat",
+    "name": "Devbhoomi Dwarka",
+    "slug": "devbhoomi-dwarka",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:gandhinagar",
+    "stateId": "state:gujarat",
+    "name": "Gandhinagar",
+    "slug": "gandhinagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:gir-somnath",
+    "stateId": "state:gujarat",
+    "name": "Gir Somnath",
+    "slug": "gir-somnath",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:jamnagar",
+    "stateId": "state:gujarat",
+    "name": "Jamnagar",
+    "slug": "jamnagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:junagadh",
+    "stateId": "state:gujarat",
+    "name": "Junagadh",
+    "slug": "junagadh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:kachchh",
+    "stateId": "state:gujarat",
+    "name": "Kachchh",
+    "slug": "kachchh",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:kheda",
+    "stateId": "state:gujarat",
+    "name": "Kheda",
+    "slug": "kheda",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:mahesana",
+    "stateId": "state:gujarat",
+    "name": "Mahesana",
+    "slug": "mahesana",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:mahisagar",
+    "stateId": "state:gujarat",
+    "name": "Mahisagar",
+    "slug": "mahisagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:morbi",
+    "stateId": "state:gujarat",
+    "name": "Morbi",
+    "slug": "morbi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:narmada",
+    "stateId": "state:gujarat",
+    "name": "Narmada",
+    "slug": "narmada",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:navsari",
+    "stateId": "state:gujarat",
+    "name": "Navsari",
+    "slug": "navsari",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:panchmahal",
+    "stateId": "state:gujarat",
+    "name": "Panchmahal",
+    "slug": "panchmahal",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:patan",
+    "stateId": "state:gujarat",
+    "name": "Patan",
+    "slug": "patan",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:porbandar",
+    "stateId": "state:gujarat",
+    "name": "Porbandar",
+    "slug": "porbandar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:rajkot",
+    "stateId": "state:gujarat",
+    "name": "Rajkot",
+    "slug": "rajkot",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:sabarkantha",
+    "stateId": "state:gujarat",
+    "name": "Sabarkantha",
+    "slug": "sabarkantha",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:surat",
+    "stateId": "state:gujarat",
+    "name": "Surat",
+    "slug": "surat",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:surendranagar",
+    "stateId": "state:gujarat",
+    "name": "Surendranagar",
+    "slug": "surendranagar",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:tapi",
+    "stateId": "state:gujarat",
+    "name": "Tapi",
+    "slug": "tapi",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:vadodara",
+    "stateId": "state:gujarat",
+    "name": "Vadodara",
+    "slug": "vadodara",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "district:gujarat:valsad",
+    "stateId": "state:gujarat",
+    "name": "Valsad",
+    "slug": "valsad",
+    "code": null,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  }
+]

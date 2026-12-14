@@ -1,0 +1,72 @@
+[
+  {
+    "id": "state:uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "slug": "uttar-pradesh",
+    "code": "UP",
+    "shortName": "UP",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:punjab",
+    "name": "Punjab",
+    "slug": "punjab",
+    "code": "PB",
+    "shortName": "Punjab",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:uttarakhand",
+    "name": "Uttarakhand",
+    "slug": "uttarakhand",
+    "code": "UK",
+    "shortName": "Uttarakhand",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:goa",
+    "name": "Goa",
+    "slug": "goa",
+    "code": "GA",
+    "shortName": "Goa",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:manipur",
+    "name": "Manipur",
+    "slug": "manipur",
+    "code": "MN",
+    "shortName": "Manipur",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "slug": "himachal-pradesh",
+    "code": "HP",
+    "shortName": "Himachal Pradesh",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  },
+  {
+    "id": "state:gujarat",
+    "name": "Gujarat",
+    "slug": "gujarat",
+    "code": "GJ",
+    "shortName": "Gujarat",
+    "isActive": true,
+    "createdAt": "2026-11-25T06:30:00.000Z",
+    "updatedAt": "2026-11-25T06:30:00.000Z"
+  }
+]

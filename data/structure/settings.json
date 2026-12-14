@@ -1,0 +1,18 @@
+[
+  {
+    "key": "MIN_ANALYTICS_GROUP_SIZE",
+    "value": "1"
+  },
+  {
+    "key": "ELECTION_PERIOD_MODE",
+    "value": "{\"restricted\":false,\"note\":\"Normal publication mode. Set restricted:true during the statutory silence period ahead of polling, per Election Commission guidance.\"}"
+  },
+  {
+    "key": "ISSUES_LIST",
+    "value": "[{\"key\":\"rojgar\",\"label\":\"रोजगार\"},{\"key\":\"mahangai\",\"label\":\"महंगाई\"},{\"key\":\"sadak\",\"label\":\"सड़क\"},{\"key\":\"bijli\",\"label\":\"बिजली\"},{\"key\":\"pani\",\"label\":\"पानी\"},{\"key\":\"shiksha\",\"label\":\"शिक्षा\"},{\"key\":\"swasthya\",\"label\":\"स्वास्थ्य\"},{\"key\":\"kanoon_vyavastha\",\"label\":\"कानून-व्यवस्था\"},{\"key\":\"krishi\",\"label\":\"कृषि\"},{\"key\":\"parivahan\",\"label\":\"परिवहन\"},{\"key\":\"jal_nikasi\",\"label\":\"जल निकासी\"},{\"key\":\"other\",\"label\":\"अन्य\"}]"
+  },
+  {
+    "key": "SYNTHETIC_DATA_MODE",
+    "value": "false"
+  }
+]

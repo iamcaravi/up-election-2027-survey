@@ -1,7 +1,7 @@
 import "server-only";
 
-import { prisma } from "./prisma";
 import { getCurrentMlaForConstituency } from "./current-mla";
+import { getPartyByShortName } from "./store/structural";
 import {
   MIN_GROUP_N,
   QUESTION_KEYS,
@@ -1032,7 +1032,7 @@ export async function loadMlaCard(scope: ResolvedScope, locale: Locale): Promise
   try {
     const mla = await getCurrentMlaForConstituency(scope.constituency.id, scope.election?.id);
     if (!mla?.name) return null;
-    const party = mla.partyShortName ? await prisma.party.findFirst({ where: { shortName: mla.partyShortName }, select: { nameEnglish: true, nameHindi: true, logoUrl: true, colorHex: true } }) : null;
+    const party = mla.partyShortName ? await getPartyByShortName(mla.partyShortName) : null;
     const partyName = locale === "hi" ? (mla.partyHindi ?? party?.nameHindi ?? mla.party) : (mla.party ?? party?.nameEnglish ?? null);
     return {
       name: locale === "hi" ? (mla.nameHindi ?? mla.name) : mla.name,

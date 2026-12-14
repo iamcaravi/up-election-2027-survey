@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { prisma } from "@/lib/prisma";
 import {
   statePath,
   electionPath,
@@ -11,6 +10,7 @@ import {
   analysisLandingPath,
 } from "@/lib/routes";
 import { SITE_URL } from "@/lib/seo";
+import { getAllElections, getAllStates, getConstituenciesForElection, getDistrictsForState } from "@/lib/store/structural";
 
 export const revalidate = 86400; // Cache and revalidate once every 24 hours
 
@@ -36,33 +36,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   try {
-    const states = await prisma.state.findMany({
-      where: { isActive: true },
-      select: {
-        slug: true,
-        updatedAt: true,
-        elections: {
-          where: { isActive: true },
-          select: {
-            slug: true,
-            updatedAt: true,
-            electionConstituencies: {
-              where: { isActive: true },
-              select: {
-                constituency: {
-                  select: {
-                    slug: true,
-                    updatedAt: true,
-                    district: { select: { slug: true } },
-                  },
-                },
-              },
-            },
-          },
-        },
-        districts: { select: { slug: true } },
-      },
-    });
+    const states = await getAllStates();
+    const elections = await getAllElections();
 
     const dynamicRoutes: MetadataRoute.Sitemap = [];
     const seenUrls = new Set<string>(staticRoutes.map((r) => r.url));
@@ -75,7 +50,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     };
 
     for (const state of states) {
-      const stateDate = state.updatedAt ?? now;
+      const stateDate = state.updatedAt ? new Date(state.updatedAt) : now;
 
       addRoute({
         url: `${siteUrl}${statePath(state.slug)}`,
@@ -91,8 +66,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 0.85,
       });
 
-      for (const election of state.elections) {
-        const electionDate = election.updatedAt ?? stateDate;
+      const stateElections = elections.filter((e) => e.stateId === state.id && e.isActive);
+      const districts = await getDistrictsForState(state.id);
+      for (const election of stateElections) {
+        const electionDate = election.updatedAt ? new Date(election.updatedAt) : stateDate;
 
         // The election overview and district-listing pages are no longer part of
         // the navigation flow (State → District → Constituency), so they are
@@ -111,7 +88,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           priority: 0.65,
         });
 
-        for (const districtSlug of new Set(state.districts.map((d) => d.slug))) {
+        for (const districtSlug of new Set(districts.map((d) => d.slug))) {
           addRoute({
             url: `${siteUrl}${districtPath(state.slug, election.slug, districtSlug)}`,
             lastModified: electionDate,
@@ -120,9 +97,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           });
         }
 
-        for (const ec of election.electionConstituencies) {
-          const cDate = ec.constituency.updatedAt ?? electionDate;
-          const cPath = `${siteUrl}${constituencyPath(state.slug, election.slug, ec.constituency.slug)}`;
+        const constituencies = await getConstituenciesForElection(election.id);
+        for (const constituency of constituencies) {
+          const cDate = constituency.updatedAt ? new Date(constituency.updatedAt) : electionDate;
+          const cPath = `${siteUrl}${constituencyPath(state.slug, election.slug, constituency.slug)}`;
 
           addRoute({
             url: cPath,
@@ -142,7 +120,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     return [...staticRoutes, ...dynamicRoutes];
   } catch (error) {
-    console.error("[sitemap] Failed to fetch dynamic routes from database, serving static fallback:", error);
+    console.error("[sitemap] Failed to fetch dynamic routes from the store, serving static fallback:", error);
     return staticRoutes;
   }
 }

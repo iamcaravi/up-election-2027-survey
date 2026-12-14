@@ -1,6 +1,7 @@
 import "server-only";
 import type { Metadata } from "next";
-import { prisma } from "./prisma";
+import { getSeoOverride, getSeoOverrides, getMediaAsset, setSeoOverride, removeSeoOverride } from "./store/content";
+import type { SeoOverrideRecord } from "./store/types";
 
 export interface SeoOverrideInput {
   title?: string | null;
@@ -9,26 +10,30 @@ export interface SeoOverrideInput {
   noindex?: boolean;
 }
 
-export async function getSeoOverride(path: string) {
-  return prisma.seoOverride.findUnique({ where: { path } });
-}
+export { getSeoOverride };
 
 export async function listSeoOverrides() {
-  return prisma.seoOverride.findMany({ orderBy: { path: "asc" } });
+  return (await getSeoOverrides()).sort((a, b) => a.path.localeCompare(b.path));
 }
 
 export async function upsertSeoOverride(path: string, data: SeoOverrideInput, editorEmail: string) {
-  return prisma.seoOverride.upsert({
-    where: { path },
-    update: { ...data, updatedBy: editorEmail },
-    create: { path, ...data, updatedBy: editorEmail },
-  });
+  const existing = (await getSeoOverride(path)) ?? { path };
+  const record: SeoOverrideRecord = {
+    ...existing,
+    title: data.title ?? undefined,
+    description: data.description ?? undefined,
+    ogImageAssetId: data.ogImageAssetId ?? undefined,
+    noindex: data.noindex ?? undefined,
+    updatedBy: editorEmail,
+  };
+  await setSeoOverride(record);
+  return record;
 }
 
 /** No-op when no override exists for `path` — resetting an already-default
  *  page is always safe. */
 export async function resetSeoOverride(path: string): Promise<void> {
-  await prisma.seoOverride.deleteMany({ where: { path } });
+  await removeSeoOverride(path);
 }
 
 // Layers a persisted SeoOverride on top of an already-built Metadata object
@@ -42,12 +47,12 @@ export async function applySeoOverride(base: Metadata, path: string): Promise<Me
   const override = await getSeoOverride(path);
   if (!override) return base;
 
-  const title = override.title || undefined;
-  const description = override.description || undefined;
+  const title = typeof override.title === "string" && override.title ? override.title : undefined;
+  const description = typeof override.description === "string" && override.description ? override.description : undefined;
 
   let ogImageUrl: string | undefined;
-  if (override.ogImageAssetId) {
-    const asset = await prisma.mediaAsset.findUnique({ where: { id: override.ogImageAssetId } });
+  if (typeof override.ogImageAssetId === "string" && override.ogImageAssetId) {
+    const asset = await getMediaAsset(override.ogImageAssetId);
     ogImageUrl = asset?.url;
   }
 

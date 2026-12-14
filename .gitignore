@@ -85,3 +85,11 @@ scripts/.out-*.json
 .vinext/
 .wrangler/
 .dev.vars*
+
+# GitHub-as-database runtime data (local dev only). Real response and
+# aggregate data lives in the private data repo and is NEVER committed to
+# the code repo — a submit would otherwise trigger a redeploy per response.
+# data/structure/ is committed (seed snapshots); data/responses/ and
+# data/aggregates/ are runtime state.
+data/responses/
+data/aggregates/

@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getStateAndElection, getDistrictsWithResponseCounts } from "@/lib/data";
-import { prisma } from "@/lib/prisma";
+import { getConstituenciesForState, getDistrictById, getOptionMeta } from "@/lib/store/structural";
+import { loadResponsesForScope } from "@/lib/store/responses";
 import { Container } from "@/components/ui/Container";
 import { StateBreadcrumb } from "@/components/state/StateBreadcrumb";
 import { StateHero } from "@/components/state/StateHero";
@@ -65,31 +66,28 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
     issueAnswers,
   ] = await Promise.all([
     getDistrictsWithResponseCounts(slug),
-    prisma.constituency.count({ where: { stateId: state.id } }),
-    prisma.surveyResponse.count({ where: { status: "VALID", constituency: { stateId: state.id } } }),
-    prisma.surveyResponse.groupBy({
-      by: ["constituencyId"],
-      where: { constituency: { stateId: state.id } },
-    }),
+    getConstituenciesForState(state.id).then((cs) => cs.length),
+    loadResponsesForScope({ stateId: state.id, status: "VALID" }).then((rs) => rs.length),
+    loadResponsesForScope({ stateId: state.id }).then((rs) => [...new Set(rs.map((r) => r.constituencyId))]),
     election
-      ? prisma.constituency.findMany({
-          where: { stateId: state.id },
-          select: {
-            slug: true,
-            name: true,
-            district: { select: { slug: true } },
-          },
-          orderBy: { number: "asc" },
+      ? getConstituenciesForState(state.id).then(async (cs) => {
+          const out = [];
+          for (const c of cs) {
+            const district = await getDistrictById(c.districtId);
+            out.push({ slug: c.slug, name: c.name, district: { slug: district?.slug ?? "" } });
+          }
+          return out;
         })
       : Promise.resolve([]),
-    prisma.surveyAnswer.findMany({
-      where: {
-        question: { key: "top_issue" },
-        response: { constituency: { stateId: state.id } },
-      },
-      select: {
-        option: { select: { key: true, label: true } },
-      },
+    loadResponsesForScope({ stateId: state.id }).then(async (rs) => {
+      const out: { option: { key: string; label: string } }[] = [];
+      for (const r of rs) {
+        for (const optionKey of r.answers.top_issue ?? []) {
+          const meta = await getOptionMeta("top_issue", optionKey);
+          if (meta) out.push({ option: { key: optionKey, label: meta.label } });
+        }
+      }
+      return out;
     }),
   ]);
 

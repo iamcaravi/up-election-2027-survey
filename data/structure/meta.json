@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-11-25T06:53:35.428Z",
+  "generator": "scripts/generate-structure.ts",
+  "source": "prisma/data/state-seeds.ts + src/lib/survey-template-data.ts + src/lib/enums.ts + src/lib/faq-data.ts",
+  "states": [
+    "uttar-pradesh",
+    "punjab",
+    "uttarakhand",
+    "goa",
+    "manipur",
+    "himachal-pradesh",
+    "gujarat"
+  ]
+}

@@ -101,8 +101,10 @@ const DEMO_QUESTION_DEFS: Array<{ key: string; label: string; order: number; opt
 // The platform's standard question set, as flat question definitions —
 // shared by both the fast bulk-insert path (createDefaultSurveyQuestions)
 // and the upsert-based repair path (ensureDefaultSurveyQuestions) so the
-// two can never drift out of sync.
-function buildDefaultQuestionDefs(opts?: DefaultQuestionOpts): DefaultQuestionDef[] {
+// two can never drift out of sync. Exported for the GitHub store structure
+// generator (scripts/generate-structure.ts), which must emit the identical
+// template.
+export function buildDefaultQuestionDefs(opts?: DefaultQuestionOpts): DefaultQuestionDef[] {
   return [
     {
       key: "mla_satisfaction",
@@ -139,8 +141,9 @@ function buildDefaultQuestionDefs(opts?: DefaultQuestionOpts): DefaultQuestionDe
 
 // Builds every option row for the standard question set, given each
 // question's already-created id (keyed by question `key`) and the state's
-// resolved party list. Shared by both the fast and repair paths.
-function buildDefaultOptionRows(
+// resolved party list. Shared by both the fast and repair paths. Exported
+// for the GitHub store structure generator (scripts/generate-structure.ts).
+export function buildDefaultOptionRows(
   questionIdByKey: Map<string, string>,
   parties: SurveyParty[]
 ): Array<{ questionId: string; key: string; label: string; order: number; partyId?: string }> {

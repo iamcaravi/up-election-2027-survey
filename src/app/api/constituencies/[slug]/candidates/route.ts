@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { apiServerError } from "@/lib/api-errors";
-import { prisma } from "@/lib/prisma";
+import { getStateAndElection } from "@/lib/data";
+import { getCandidates, getConstituencyBySlug, getPartyById } from "@/lib/store/structural";
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -11,42 +12,44 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
   }
 
   try {
-    const state = await prisma.state.findUnique({ where: { slug: stateSlug } });
-    if (!state) return NextResponse.json({ error: "Not found" }, { status: 404 });
-
-    const election = electionSlug
-      ? await prisma.election.findUnique({ where: { stateId_slug: { stateId: state.id, slug: electionSlug } } })
-      : await prisma.election.findFirst({ where: { stateId: state.id, isActive: true }, orderBy: { year: "desc" } });
-    if (!election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const stateAndElection = await getStateAndElection(stateSlug, electionSlug ?? undefined);
+    if (!stateAndElection || !stateAndElection.election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const { state, election } = stateAndElection;
 
     // constituency slug is only unique within a state, so it must be looked
     // up scoped to the resolved state — never globally.
-    const constituency = await prisma.constituency.findUnique({
-      where: { stateId_slug: { stateId: state.id, slug } },
-      select: { id: true },
-    });
+    const constituency = await getConstituencyBySlug(state.id, slug);
     if (!constituency) return NextResponse.json({ error: "Not found" }, { status: 404 });
 
-    const candidates = await prisma.candidate.findMany({
-      where: { constituencyId: constituency.id, electionId: election.id, isActive: true },
-      include: { party: { select: { nameEnglish: true, nameHindi: true, shortName: true, colorHex: true, logoUrl: true } } },
-      orderBy: { name: "asc" },
-    });
+    const candidates = await getCandidates({ constituencyId: constituency.id, electionId: election.id, isActive: true });
+    candidates.sort((a, b) => a.name.localeCompare(b.name));
 
-    return NextResponse.json(
-      candidates.map((c) => ({
+    const out = [];
+    for (const c of candidates) {
+      const party = c.partyId ? await getPartyById(c.partyId) : null;
+      out.push({
         id: c.id,
         slug: c.slug,
         name: c.name,
         status: c.status,
         confidenceScore: c.confidenceScore,
-        party: c.party,
+        party: party
+          ? {
+              nameEnglish: party.nameEnglish,
+              nameHindi: party.nameHindi,
+              shortName: party.shortName,
+              colorHex: party.colorHex,
+              logoUrl: party.logoUrl,
+            }
+          : null,
         photoUrl: c.photoUrl,
         photoVerified: c.photoVerified,
         currentOffice: c.currentOffice,
         background: c.background,
-      }))
-    );
+      });
+    }
+
+    return NextResponse.json(out);
   } catch (error) {
     return apiServerError(
       "GET /api/constituencies/[slug]/candidates",

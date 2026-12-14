@@ -1,0 +1,370 @@
+{
+  "questions": [
+    {
+      "key": "mla_satisfaction",
+      "label": "क्या आप अपने वर्तमान विधायक (MLA) के कार्यों से कितने संतुष्ट हैं?",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 1,
+      "options": [
+        {
+          "key": "satisfied",
+          "label": "हाँ, बहुत खुश हूँ",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "somewhat_satisfied",
+          "label": "कुछ हद तक खुश हूँ",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "dissatisfied",
+          "label": "नहीं, खुश नहीं हूँ",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "undecided",
+          "label": "कह नहीं सकते",
+          "order": 3,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "party_preference",
+      "label": "अगर आज विधानसभा चुनाव हों, तो आप किस पार्टी को वोट देना पसंद करेंगे?",
+      "type": "SINGLE_CHOICE",
+      "required": true,
+      "allowSkip": false,
+      "order": 2,
+      "options": []
+    },
+    {
+      "key": "candidate_choice",
+      "label": "आपकी चुनी हुई पार्टी की ओर से उम्मीदवार के रूप में आप किसे पसंद करेंगे?",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 3,
+      "options": [
+        {
+          "key": "other",
+          "label": "Other",
+          "order": 999,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "top_issue",
+      "label": "आपके क्षेत्र में सबसे बड़ा मुद्दा क्या है?",
+      "type": "MULTIPLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 4,
+      "options": [
+        {
+          "key": "rojgar",
+          "label": "रोजगार",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "mahangai",
+          "label": "महंगाई",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "sadak",
+          "label": "सड़क",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "bijli",
+          "label": "बिजली",
+          "order": 3,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "pani",
+          "label": "पानी",
+          "order": 4,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "shiksha",
+          "label": "शिक्षा",
+          "order": 5,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "swasthya",
+          "label": "स्वास्थ्य",
+          "order": 6,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "kanoon_vyavastha",
+          "label": "कानून-व्यवस्था",
+          "order": 7,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "krishi",
+          "label": "कृषि",
+          "order": 8,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "parivahan",
+          "label": "परिवहन",
+          "order": 9,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "jal_nikasi",
+          "label": "जल निकासी",
+          "order": 10,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "other",
+          "label": "अन्य",
+          "order": 11,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "age_group",
+      "label": "आयु वर्ग",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 5,
+      "options": [
+        {
+          "key": "18-24",
+          "label": "18–24",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "25-34",
+          "label": "25–34",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "35-44",
+          "label": "35–44",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "45-54",
+          "label": "45–54",
+          "order": 3,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "55-64",
+          "label": "55–64",
+          "order": 4,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "65+",
+          "label": "65+",
+          "order": 5,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "prefer_not_to_say",
+          "label": "Prefer not to say",
+          "order": 999,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "gender",
+      "label": "लिंग",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 6,
+      "options": [
+        {
+          "key": "male",
+          "label": "Male",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "female",
+          "label": "Female",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "other",
+          "label": "Other",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "prefer_not_to_say",
+          "label": "Prefer not to say",
+          "order": 999,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "social_category",
+      "label": "सामाजिक श्रेणी",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 7,
+      "options": [
+        {
+          "key": "general",
+          "label": "General",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "obc",
+          "label": "OBC",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "sc",
+          "label": "SC",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "st",
+          "label": "ST",
+          "order": 3,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "prefer_not_to_say",
+          "label": "Prefer not to say",
+          "order": 999,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    },
+    {
+      "key": "religion",
+      "label": "धर्म",
+      "type": "SINGLE_CHOICE",
+      "required": false,
+      "allowSkip": true,
+      "order": 8,
+      "options": [
+        {
+          "key": "hindu",
+          "label": "Hindu",
+          "order": 0,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "muslim",
+          "label": "Muslim",
+          "order": 1,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "sikh",
+          "label": "Sikh",
+          "order": 2,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "christian",
+          "label": "Christian",
+          "order": 3,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "buddhist",
+          "label": "Buddhist",
+          "order": 4,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "jain",
+          "label": "Jain",
+          "order": 5,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "other",
+          "label": "Other",
+          "order": 6,
+          "partyId": null,
+          "candidateRef": null
+        },
+        {
+          "key": "prefer_not_to_say",
+          "label": "Prefer not to say",
+          "order": 999,
+          "partyId": null,
+          "candidateRef": null
+        }
+      ]
+    }
+  ]
+}

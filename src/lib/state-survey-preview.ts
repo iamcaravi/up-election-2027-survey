@@ -1,6 +1,6 @@
 ﻿import "server-only";
 
-import { prisma } from "@/lib/prisma";
+import { getStateBySlug, getActiveElectionForState } from "@/lib/store/structural";
 import { getPublicStatewideResults } from "@/lib/public-statewide-results";
 import { displayStateName } from "@/lib/utils";
 import type { Locale } from "@/lib/i18n/LocaleProvider";
@@ -31,20 +31,10 @@ export async function getStateSurveyPreviewData(
   stateSlug: string,
   locale: Locale = "hi"
 ): Promise<StateSurveyPreviewData | null> {
-  const state = await prisma.state.findUnique({
-    where: { slug: stateSlug },
-    include: {
-      elections: {
-        where: { isActive: true },
-        orderBy: { year: "desc" },
-        take: 1,
-      },
-    },
-  });
-
+  const state = await getStateBySlug(stateSlug);
   if (!state) return null;
 
-  const activeElection = state.elections[0] ?? null;
+  const activeElection = await getActiveElectionForState(state.id);
   const stateNameLocalized = displayStateName(state.name, state.slug, locale);
 
   if (!activeElection) {

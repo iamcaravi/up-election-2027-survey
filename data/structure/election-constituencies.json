@@ -1,0 +1,4702 @@
+[
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:behat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nakur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:saharanpur-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:saharanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:deoband",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rampur-maniharan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gangoh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kairana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:thana-bhawan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shamli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:budhana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:charthawal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:purqazi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:muzaffarnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khatauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meerapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:najibabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nagina",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:barhapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dhampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nehtaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bijnor",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chandpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:noorpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kanth",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:thakurdwara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:moradabad-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:moradabad-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kundarki",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bilari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chandausi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:asmoli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sambhal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:suar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chamraua",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bilaspur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:milak",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dhanaura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:naugawan-sadat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:amroha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hasanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:siwalkhas",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sardhana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hastinapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kithore",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meerut-cantt",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meerut",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meerut-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chhaprauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:baraut",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bagpat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:loni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:muradnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sahibabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ghaziabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:modinagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dhaulana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:garhmukteshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:noida",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dadri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jewar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sikandrabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bulandshahr",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:syana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:anupshahr",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:debai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shikarpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khurja",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khair",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:barauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:atrauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chharra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:koil",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:aligarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:iglas",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hathras",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sadabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sikandra-rao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chhata",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mant",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:goverdhan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mathura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:baldev",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:etmadpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:agra-cantt",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:agra-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:agra-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:agra-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:fatehpur-sikri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kheragarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:fatehabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tundla",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jasrana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:firozabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shikohabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sirsaganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kasganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:amanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:patiyali",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:aliganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:etah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:marhara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jalesar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mainpuri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhongaon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kishni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:karhal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gunnaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bisauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sahaswan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bilsi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:badaun",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shekhupur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dataganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:baheri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meerganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhojipura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nawabganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:faridpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bithari-chainpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bareilly",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bareilly-cantt",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:aonla",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pilibhit",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:barkhera",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:puranpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bisalpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:katra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jalalabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tilhar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:powayan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shahjahanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dadraul",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:palia",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nighasan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gola-gokrannath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sri-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dhaurahra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lakhimpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kasta",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mohammdi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:maholi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sitapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hargaon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:laharpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:biswan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sevata",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mahmoodabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sidhauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:misrikh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sawayazpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shahabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hardoi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gopamau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sandi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bilgram-mallanwan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:balamau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sandila",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bangarmau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:safipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mohan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:unnao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhagwantnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:purwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:malihabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bakshi-kaa-talab",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sarojini-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lucknow-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lucknow-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lucknow-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lucknow-central",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lucknow-cantonment",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mohanlalganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bachhrawan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tiloi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:harchandpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rae-bareli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:salon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sareni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:unchahar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jagdishpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gauriganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:amethi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:isauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sultanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sadar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lambhua",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kadipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kaimganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:amritpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:farrukhabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhojpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chhibramau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tirwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kannauj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jaswantnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:etawah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bharthana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bidhuna",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dibiyapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:auraiya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rasulabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:akbarpur-raniya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sikandra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhognipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bilhaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bithoor",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kalyanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:govind-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sishamau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:arya-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kidwai-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kanpur-cantonment",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:maharajpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ghatampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:madhogarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kalpi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:orai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:babina",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jhansi-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mauranipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:garautha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lalitpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mehroni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hamirpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mahoba",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:charkhari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tindwari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:baberu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:naraini",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:banda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chitrakoot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:manikpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jahanabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bindki",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:fatehpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ayah-shah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:husainganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khaga",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rampur-khas",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:babaganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kunda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:vishwanathganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pratapgarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:patti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:raniganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sirathu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:manjhanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chail",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:phaphamau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:soraon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:phulpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pratappur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:handia",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:meja",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:karachhana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:prayagraj-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:prayagraj-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:prayagraj-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:koraon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kursi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ram-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:barabanki",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:zaidpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dariyabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rudauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:haidergarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:milkipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bikapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ayodhya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:goshainganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:katehari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tanda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:alapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jalalpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:akbarpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:balha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nanpara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:matera",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mahasi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bahraich",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:payagpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kaiserganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhinga",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shrawasti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tulsipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gainsari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:utraula",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:balrampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mehnaun",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gonda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:katra-bazar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:colonelganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tarabganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mankapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gaura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shohratgarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kapilvastu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bansi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:itwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:domariyaganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:harraiya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kaptanganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rudhauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:basti-sadar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mahadewa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:menhdawal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khalilabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:dhanghata",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pharenda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nautanwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:siswa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:maharajganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:paniyara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:campierganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pipraich",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gorakhpur-urban",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gorakhpur-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sahajanwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khajani",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chauri-chaura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bansgaon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chillupar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:khadda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:padrauna",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:tamkuhi-raj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:fazilnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kushinagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:hata",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ramkola",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rudrapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:deoria",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pathardeva",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rampur-karkhana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhatpar-rani",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:salempur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:barhaj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:atrauliya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gopalpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sagri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mubarakpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:azamgarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:nizamabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:phoolpur-pawai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:didarganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:lalganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mehnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:madhuban",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ghosi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:muhammadabad-gohna",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mau",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:belthara-road",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rasara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sikanderpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:phephana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ballia-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bansdih",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bairia",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:badlapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shahganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jaunpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:malhani",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mungra-badshahpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:machhlishahr",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mariyahu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:zafrabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:kerakat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jakhanian",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:saidpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ghazipur-sadar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:jangipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:zahoorabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mohammadabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:zamania",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mughalsarai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sakaldiha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:saiyadraja",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chakia",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:pindra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ajagara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:shivpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:rohaniya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:varanasi-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:varanasi-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:varanasi-cantonment",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:sevapuri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:bhadohi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:gyanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:aurai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chhanbey",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:mirzapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:majhawan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:chunar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:marihan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:ghorawal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:robertsganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:obra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttar-pradesh:assembly-2027",
+    "constituencyId": "constituency:uttar-pradesh:duddhi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sujanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bhoa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:pathankot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:gurdaspur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dina-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:qadian",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:batala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sri-hargobindpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:fatehgarh-churian",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dera-baba-nanak",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ajnala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:raja-sansi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:majitha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jandiala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amritsar-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amritsar-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amritsar-central",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amritsar-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amritsar-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:attari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:tarn-taran",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:khem-karan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:patti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:khadoor-sahib",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:baba-bakala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bholath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:kapurthala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sultanpur-lodhi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:phagwara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:phillaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:nakodar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:shahkot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:kartarpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jalandhar-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jalandhar-central",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jalandhar-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jalandhar-cantt",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:adampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:mukerian",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dasuya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:urmar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sham-chaurasi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:hoshiarpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:chabbewal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:garhshankar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:banga",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:nawan-shahr",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:balachaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:anandpur-sahib",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:rupnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:chamkaur-sahib",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:kharar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:s-a-s-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bassi-pathana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:fatehgarh-sahib",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amloh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:khanna",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:samrala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sahnewal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ludhiana-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ludhiana-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:atam-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ludhiana-central",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ludhiana-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ludhiana-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:gill",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:payal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dakha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:raikot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jagraon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:nihal-singhwala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bhagha-purana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:moga",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dharamkot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:zira",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:firozpur-city",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:firozpur-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:guru-har-sahai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jalalabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:fazilka",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:abohar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:balluana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:lambi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:gidderbaha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:malout",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:muktsar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:faridkot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:kotkapura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:jaitu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:rampura-phul",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bhucho-mandi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bathinda-urban",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bathinda-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:talwandi-sabo",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:maur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:mansa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sardulgarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:budhlada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:lehra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dirba",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sunam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:bhadaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:barnala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:mehal-kalan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:malerkotla",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:amargarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dhuri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sangrur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:nabha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:patiala-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:rajpura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:dera-bassi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:ghanaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:sanour",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:patiala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:samana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:punjab:assembly-2027",
+    "constituencyId": "constituency:punjab:shutrana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:purola",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:yamunotri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:gangotri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:badrinath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:tharali",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:karnaprayag",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kedarnath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:rudraprayag",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:ghansali",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:devprayag",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:narendranagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:pratapnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:tehri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:dhanaulti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:chakrata",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:vikasnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:sahaspur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:dharampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:raipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:rajpur-road",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:dehradun-cantonment",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:mussoorie",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:doiwala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:rishikesh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:haridwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:bhel-ranipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:jwalapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:bhagwanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:jhabrera",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:piran-kaliyar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:roorkee",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:khanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:manglaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:laksar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:haridwar-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:yamkeshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:pauri",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:srinagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:chaubattakhal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:lansdowne",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kotdwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:dharchula",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:didihat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:pithoragarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:gangolihat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kapkot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:bageshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:dwarahat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:salt",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:ranikhet",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:someshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:almora",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:jageshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:lohaghat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:champawat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:lalkuan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:bhimtal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:nainital",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:haldwani",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kaladhungi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:ramnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:jaspur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kashipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:bajpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:gadarpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:rudrapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:kichha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:sitarganj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:nanakmatta",
+    "isActive": true
+  },
+  {
+    "electionId": "election:uttarakhand:assembly-2027",
+    "constituencyId": "constituency:uttarakhand:khatima",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:mandrem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:pernem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:bicholim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:tivim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:mapusa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:siolim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:saligao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:calangute",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:porvorim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:aldona",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:panaji",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:taleigao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:santa-cruz",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:st-andre",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:cumbarjua",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:maem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:sanquelim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:poriem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:valpoi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:priol",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:ponda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:siroda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:marcaim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:mormugao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:vasco-da-gama",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:dabolim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:cortalim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:nuvem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:curtorim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:fatorda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:margao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:benaulim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:navelim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:cuncolim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:velim",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:quepem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:curchorem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:sanvordem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:sanguem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:goa:assembly-2027",
+    "constituencyId": "constituency:goa:canacona",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:khundrakpam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:heingang",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:khurai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:kshetrigao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:thongju",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:keirao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:andro",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:lamlai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:thangmeiband",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:uripok",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:sagolband",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:keishamthong",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:singjamei",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:yaiskul",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:wangkhei",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:sekmai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:lamsang",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:konthoujam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:patsoi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:langthabal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:naoriya-pakhanglakpa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:wangoi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:mayang-imphal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:nambol",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:oinam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:bishnupur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:moirang",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:thanga",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:kumbi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:lilong",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:thoubal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:wangkhem",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:heirok",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:wangjing-tentha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:khangabok",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:wabgai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:kakching",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:hiyanglam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:sugnu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:jiribam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:chandel",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:tengnoupal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:phungyar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:ukhrul",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:chingai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:saikul",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:karong",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:mao",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:tadubi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:kangpokpi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:saitu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:tamei",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:tamenglong",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:nungba",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:tipaimukh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:thanlon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:henglep",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:churachandpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:saikot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:manipur:assembly-2027",
+    "constituencyId": "constituency:manipur:singhat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:churah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:bharmour",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:chamba",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:dalhousie",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:bhattiyat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nurpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:indora",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:fatehpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jawali",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:dehra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jaswan-pragpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jawalamukhi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jaisinghpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sullah",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nagrota",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kangra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:shahpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:dharamshala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:palampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:baijnath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:lahaul-and-spiti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:manali",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kullu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:banjar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:anni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:karsog",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sundernagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nachan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:seraj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:darang",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jogindernagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:dharampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:mandi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:balh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sarkaghat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:bhoranj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sujanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:hamirpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:barsar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nadaun",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:chintpurni",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:gagret",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:haroli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:una",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kutlehar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jhanduta",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:ghumarwin",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:bilaspur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sri-naina-deviji",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:arki",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nalagarh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:doon",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:solan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kasauli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:pachhad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:nahan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:sri-renukaji",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:paonta-sahib",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:shillai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:chopal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:theog",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kasumpti",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:shimla",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:shimla-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:jubbal-kotkhai",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:rampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:rohru",
+    "isActive": true
+  },
+  {
+    "electionId": "election:himachal-pradesh:assembly-2027",
+    "constituencyId": "constituency:himachal-pradesh:kinnaur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:abdasa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mandvi-kachchh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bhuj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:anjar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gandhidham",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rapar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vav",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:tharad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dhanera",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:danta",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vadgam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:palanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:deesa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:deodar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kankrej",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:radhanpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:chanasma",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:patan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sidhpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kheralu",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:unjha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:visnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bechraji",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kadi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mahesana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vijapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:himatnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:idar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:khedbrahma",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bhiloda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:modasa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bayad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:prantij",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dahegam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gandhinagar-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gandhinagar-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mansa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kalol-gandhinagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:viramgam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sanand",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:ghatlodia",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vejalpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vatva",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:ellisbridge",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:naranpura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:nikol",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:naroda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:thakkarbapa-nagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bapunagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:amraiwadi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dariapur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jamalpur-khadiya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:maninagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:danilimda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sabarmati",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:asarwa",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:daskroi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dholka",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dhandhuka",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dasada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:limdi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:wadhwan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:chotila",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dhangadhra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:morbi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:tankara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:wankaner",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rajkot-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rajkot-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rajkot-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rajkot-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jasdan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gondal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jetpur-rajkot",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dhoraji",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kalavad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jamnagar-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jamnagar-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jamnagar-south",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jamjodhpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:khambhaliya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dwarka",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:porbandar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kutiyana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:manavadar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:junagadh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:visavadar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:keshod",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mangrol-junagadh",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:somnath",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:talala",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kodinar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:una",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dhari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:amreli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:lathi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:savarkundla",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:rajula",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mahuva-bhavnagar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:talaja",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gariadhar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:palitana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bhavnagar-rural",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bhavnagar-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bhavnagar-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gadhada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:botad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:khambhat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:borsad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:anklav",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:umreth",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:anand",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:petlad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sojitra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:matar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:nadiad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mehmedabad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mahudha",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:thasra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kapadvanj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:balasinor",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:lunawada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:santrampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:shehra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:morva-hadaf",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:godhra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kalol-panchmahal",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:halol",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:fatepura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jhalod",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:limkheda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dahod",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:garbada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:devgadhbariya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:savli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vaghodiya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:chhota-udaipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jetpur-chhota-udaipur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sankheda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dabhoi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vadodara-city",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:sayajigunj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:akota",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:raopura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:manjalpur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:padra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:karjan",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:nandod",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dediapada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jambusar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vagra",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jhagadiya",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bharuch",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:ankleshwar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:olpad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mangrol-surat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mandvi-surat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kamrej",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:surat-east",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:surat-north",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:varachha-road",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:karanj",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:limbayat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:udhana",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:majura",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:katargam",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:surat-west",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:choryasi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:bardoli",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:mahuva-surat",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vyara",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:nizar",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dangs",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:jalalpore",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:navsari",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:gandevi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:vansda",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:dharampur",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:valsad",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:pardi",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:kaprada",
+    "isActive": true
+  },
+  {
+    "electionId": "election:gujarat:assembly-2027",
+    "constituencyId": "constituency:gujarat:umbergaon",
+    "isActive": true
+  }
+]

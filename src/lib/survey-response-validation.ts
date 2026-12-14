@@ -1,7 +1,7 @@
 import "server-only";
 
-import type { PrismaClient } from "@prisma/client";
 import { isCandidateEligibleForSurveyParty, isSpecialPartyPreferenceKey } from "./survey-eligibility";
+import { getCandidateById, isElectionConstituencyActive } from "./store/structural";
 
 export interface SubmittedSurveyAnswer {
   questionKey: string;
@@ -37,7 +37,57 @@ export interface SubmissionSurvey {
   questions: SubmissionQuestion[];
 }
 
-export type SurveyValidationDb = Pick<PrismaClient, "electionConstituency" | "candidate">;
+/**
+ * The only two lookups submission validation needs from the store, kept in
+ * the old Prisma-client shape so validateSurveySubmission itself is
+ * untouched. Backed by structure files (election-constituencies.json,
+ * candidates.json) — no database.
+ */
+export interface SurveyValidationDb {
+  electionConstituency: {
+    findUnique(args: {
+      where: { electionId_constituencyId: { electionId: string; constituencyId: string } };
+      select?: { isActive: boolean };
+    }): Promise<{ isActive: boolean } | null>;
+  };
+  candidate: {
+    findUnique(args: {
+      where: { id: string };
+      select?: { electionId: boolean; constituencyId: boolean; partyId: boolean; status: boolean; isActive: boolean };
+    }): Promise<{
+      electionId: string;
+      constituencyId: string;
+      partyId: string | null;
+      status: string;
+      isActive: boolean;
+    } | null>;
+  };
+}
+
+export const storeValidationDb: SurveyValidationDb = {
+  electionConstituency: {
+    async findUnique({ where }) {
+      const active = await isElectionConstituencyActive(
+        where.electionId_constituencyId.electionId,
+        where.electionId_constituencyId.constituencyId
+      );
+      return active ? { isActive: true } : null;
+    },
+  },
+  candidate: {
+    async findUnique({ where }) {
+      const c = await getCandidateById(where.id);
+      if (!c) return null;
+      return {
+        electionId: c.electionId,
+        constituencyId: c.constituencyId,
+        partyId: c.partyId,
+        status: c.status,
+        isActive: c.isActive,
+      };
+    },
+  },
+};
 
 export interface ResolvedSurveyAnswer {
   questionId: string;

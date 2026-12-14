@@ -53,13 +53,19 @@ const worker = {
     // runtime and Prisma code read DATABASE_URL/SESSION_SECRET from process.env.
     // nodejs_compat_populate_process_env is enabled too, but this bridge is
     // intentionally retained because it was the known-working path on this
-    // deployment before the Cloudflare migration fixes.
+    // deployment before the Cloudflare migration fixes. GITHUB_TOKEN and the
+    // VINEXT_KV_CACHE binding ride the same bridge for the GitHub store
+    // (src/lib/ghdb.ts) and presence (src/lib/presence.ts).
     const globalState = globalThis as typeof globalThis & {
       __DATABASE_URL?: string;
       __SESSION_SECRET?: string;
+      __GITHUB_TOKEN?: string;
+      __VINEXT_KV_CACHE?: unknown;
     };
     if (env?.DATABASE_URL) globalState.__DATABASE_URL = env.DATABASE_URL;
     if (env?.SESSION_SECRET) globalState.__SESSION_SECRET = env.SESSION_SECRET;
+    if (env?.GITHUB_TOKEN) globalState.__GITHUB_TOKEN = env.GITHUB_TOKEN;
+    if (env?.VINEXT_KV_CACHE) globalState.__VINEXT_KV_CACHE = env.VINEXT_KV_CACHE;
 
     const url = new URL(request.url);
 

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { apiServerError } from "@/lib/api-errors";
-import { prisma } from "@/lib/prisma";
+import { getStateAndElection } from "@/lib/data";
+import { getConstituencyBySlug } from "@/lib/store/structural";
 import { getPublicSurveyResults } from "@/lib/public-survey-results";
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
@@ -12,20 +13,13 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
   }
 
   try {
-    const state = await prisma.state.findUnique({ where: { slug: stateSlug } });
-    if (!state) return NextResponse.json({ error: "Not found" }, { status: 404 });
-
-    const election = electionSlug
-      ? await prisma.election.findUnique({ where: { stateId_slug: { stateId: state.id, slug: electionSlug } } })
-      : await prisma.election.findFirst({ where: { stateId: state.id, isActive: true }, orderBy: { year: "desc" } });
-    if (!election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const stateAndElection = await getStateAndElection(stateSlug, electionSlug ?? undefined);
+    if (!stateAndElection || !stateAndElection.election) return NextResponse.json({ error: "Not found" }, { status: 404 });
+    const { state, election } = stateAndElection;
 
     // constituency slug is only unique within a state, so it must be looked
     // up scoped to the resolved state — never globally.
-    const constituency = await prisma.constituency.findUnique({
-      where: { stateId_slug: { stateId: state.id, slug } },
-      select: { id: true },
-    });
+    const constituency = await getConstituencyBySlug(state.id, slug);
     if (!constituency) return NextResponse.json({ error: "Not found" }, { status: 404 });
 
     const results = await getPublicSurveyResults(election.id, constituency.id);
